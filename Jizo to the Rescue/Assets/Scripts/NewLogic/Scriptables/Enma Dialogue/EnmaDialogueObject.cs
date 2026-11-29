@@ -17,5 +17,7 @@ public class EnmaDialogueObject : ScriptableObject
     public List<CutsceneLine> person3BadLines = new(); 
     public List<CutsceneLine> person3GoodLines = new();
 
+    public TutorialSet dayTutorialSet = new();
+
 
 }

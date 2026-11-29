@@ -30,11 +30,13 @@ public class theInterviewScontroller : MonoBehaviour
     [SerializeField] Button resetButton;
  
     [Header("Judgment Stuff")]
-    [SerializeField] Image Realmimage; //placeohlder for the sprites
+    [SerializeField] public Image Realmimage; //placeohlder for the sprites
     [SerializeField] GameObject nextButton;
     [SerializeField] Sprite hellSprite;
     [SerializeField] Sprite humanSprite;
     [SerializeField] Sprite heavenSprite;
+    [SerializeField] Animator judgementAnimator;
+
 
     [Header("CaseFile")]
     [SerializeField] CaseFileController caseFile;
@@ -86,6 +88,7 @@ public class theInterviewScontroller : MonoBehaviour
 
     void Start()  // <-- NEW METHOD
 {
+    //Realmimage.sprite = hellSprite;
     theGAMEMANAGER.Instance.interviewController = this;
     theGAMEMANAGER.Instance.StartDay();
 }
@@ -134,7 +137,7 @@ public class theInterviewScontroller : MonoBehaviour
                 break;
 
             case Stage.Judgment:
-                ShowJudgmentImage(); // judgment dialogue is over
+                //ShowJudgmentImage(); // judgment dialogue is over
                 break;
         }
     }
@@ -230,27 +233,50 @@ public class theInterviewScontroller : MonoBehaviour
             cutscenePlayer.Play(person.heavenLines);
         }
     }
- 
- //show off our potential animations!!
-    void ShowJudgmentImage()
+
+     //handle judgment animations!!
+    void PlayJudgementAnimation()
     {
+        hellSprite=null;
+        Realmimage.sprite = hellSprite;
         if (chosenRealm == Realm.Hell)
         {
-            Realmimage.sprite = hellSprite;
+            judgementAnimator.SetTrigger("hellAnimTrig");
         }
         else if (chosenRealm == Realm.Human)
         {
-            Realmimage.sprite = humanSprite;
+            judgementAnimator.SetTrigger("humanAnimTrig");
         }
         else
         {
-            Realmimage.sprite = heavenSprite;
+            judgementAnimator.SetTrigger("pureAnimTrig");
         }
  
         Realmimage.gameObject.SetActive(true);
         nextButton.SetActive(true);
         judgementButton.gameObject.SetActive(false);
     }
+ 
+//  //show off our potential animations!!
+//     void ShowJudgmentImage()
+//     {
+//         if (chosenRealm == Realm.Hell)
+//         {
+//             Realmimage.sprite = hellSprite;
+//         }
+//         else if (chosenRealm == Realm.Human)
+//         {
+//             Realmimage.sprite = humanSprite;
+//         }
+//         else
+//         {
+//             Realmimage.sprite = heavenSprite;
+//         }
+ 
+//         Realmimage.gameObject.SetActive(true);
+//         nextButton.SetActive(true);
+//         judgementButton.gameObject.SetActive(false);
+//     }
 
     public void NextClicked()
     {

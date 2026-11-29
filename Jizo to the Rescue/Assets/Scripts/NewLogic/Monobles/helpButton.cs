@@ -55,8 +55,8 @@ public class helpButton: MonoBehaviour
 
         tutorialPanel.anchoredPosition = currSeg.coords; //coords yay
 
-        //arrowTutorial.anchoredPosition = currSeg.arrowcoords;
-        //arrowTutorial.localRotation = Quaternion.Euler(0f, 0f, currSeg.arrowrotation);
+        // arrowTutorial.anchoredPosition = currSeg.arrowcoords;
+        // arrowTutorial.localRotation = Quaternion.Euler(0f, 0f, currSeg.arrowrotation);
 
         textBox.text = currSeg.lines[lineIndex];
 
@@ -71,11 +71,11 @@ public class helpButton: MonoBehaviour
 
             if (s == currSeg)
             {
-                s.highlight.SetActive(true);
+                s.highlight.gameObject.SetActive(true);
             }
             else
             {
-                s.highlight.SetActive(false);  //should disable all the other highlights
+                s.highlight.gameObject.SetActive(false);  //should disable all the other highlights
             }
         }
     }
@@ -111,7 +111,7 @@ public class helpButton: MonoBehaviour
         foreach (TutorialSegment s in segments)
         {
             if (s.highlight != null)
-                s.highlight.SetActive(false);
+                s.highlight.gameObject.SetActive(false);
         }
         tutorialPanel.gameObject.SetActive(false);
 
@@ -126,11 +126,12 @@ public class TutorialSegment
 {
     public List<string> lines;
     public Vector2 coords; // where the panel moves to
-    public GameObject highlight;
+    // public GameObject highlight;
+    public RectTransform highlight;
 
-    //public Vector2 arrowcoords; //where arrow moves
+    // public Vector2 arrowcoords; //where arrow moves
 
-    //public float arrowrotation; //where arrow points
+    // public float arrowrotation; //where arrow points
 
 }
 

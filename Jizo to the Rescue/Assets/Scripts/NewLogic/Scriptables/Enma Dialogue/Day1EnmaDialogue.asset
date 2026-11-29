@@ -125,3 +125,33 @@ MonoBehaviour:
   - character_text: Though I would like to know more about her story... tricked by a mouse? How absurd.
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
+  dayTutorialSet:
+    segments:
+    - lines:
+      - Hello, Jizo.
+      - To get you started, I'll show you around.
+      coords: {x: 0, y: 0}
+      highlight: {fileID: 0}
+    - lines:
+      - Here, you'll find the judgement toggle button to make your judgements whenever you feel you have enough information.
+      - Be wise where you send them.
+      coords: {x: 0, y: 0}
+      highlight: {fileID: 0}
+    - lines:
+      - Make sure to keep a watch on your reputation bar here!
+      - If it gets too low, I'm afraid you won't be able to continue judging.
+      coords: {x: 0, y: 0}
+      highlight: {fileID: 0}
+    - lines:
+      - You can rereview characters' case files here if you need more information.
+      coords: {x: 0, y: 0}
+      highlight: {fileID: 0}
+    - lines:
+      - Communicate with characters with these buttons.
+      coords: {x: 0, y: 0}
+      highlight: {fileID: 0}
+    - lines:
+      - If you ever need to reset your progress, go ahead and click this settings button and hit reset.
+      - Be warned--it will reset ALL your progress. So only do so when you're absolutely ready to.
+      coords: {x: 0, y: 0}
+      highlight: {fileID: 0}

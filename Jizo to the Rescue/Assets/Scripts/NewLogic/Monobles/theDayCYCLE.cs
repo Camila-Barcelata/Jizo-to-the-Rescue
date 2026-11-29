@@ -12,7 +12,6 @@ public class theDayCYCLE : MonoBehaviour
     public List<CharacterDetailsInspector> dayPeople; // people interviewed in a day
 
 
-
     //for the results page after a day's work
     [SerializeField] GameObject statsReviewPanel;
     [SerializeField] TMP_Text statsText;

@@ -6,8 +6,10 @@ using System;
 
 public class NextComicPage : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public GameObject[] pages;
+    // //key = page number, val = 
+    // public Dictionary<int, List<Sprite>>() pagesDict;
+    //objs to set active
+    public GameObject[] pageImages;
     int pagesIndex = 0;
 
     //j = 1 in inspector, only there to increment through 
@@ -17,7 +19,7 @@ public class NextComicPage : MonoBehaviour
         try
         {
             pagesIndex ++;
-            pages[pagesIndex].SetActive(true);
+            pageImages[pagesIndex].SetActive(true);
         }
         catch(IndexOutOfRangeException indexOutOfRangeException)
         {
