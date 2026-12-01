@@ -8728,6 +8728,7 @@ MonoBehaviour:
   enmaDialogueObjects:
   - {fileID: 11400000, guid: 2d90110fc6c8d8840b359238a2e9c2c1, type: 2}
   - {fileID: 11400000, guid: 08894dc846f924e4c817e5cf7cb5937a, type: 2}
+  - {fileID: 11400000, guid: 9b832da7913d4944eb05de830a1433e0, type: 2}
   day: 0
   reputationValue: 50
   lives: 3
