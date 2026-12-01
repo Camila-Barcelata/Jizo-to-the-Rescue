@@ -28,6 +28,9 @@ public class theGAMEMANAGER : MonoBehaviour
     public int soulsSentToHuman;
     public int soulsSentToHeaven;
 
+    public bool sinnerSentToHell;
+    public bool yanagiyaSentToHell;
+
 
     public string ExitReason;
  
@@ -116,11 +119,41 @@ public class theGAMEMANAGER : MonoBehaviour
         if (day == 1) //changed this because days were actually taking me out
         { start = 0; end = 3; }
         else if (day == 2)
-        { start = 3; end = 6; }
+        { 
+            start = 3; 
+            end = 6; 
+            if(!sinnerSentToHell)
+            {
+                for(int i = 3; i<5 && i < characters.Count; i++)
+                {
+                    picks.Add(characters[i]);
+                }
+                picks.Add(characters[6]); //supposed to be the sinner2human character
+                return picks;
+            }
+
+        }
         else if (day == 3) 
-        { start = 6; end = 9; }
+        { 
+            start = 7; 
+            end = 11;
+            if(!yanagiyaSentToHell)
+            {
+                picks.Add(characters[7]);
+                picks.Add(characters[9]);  //supposed to be the yanagiya2human character
+                picks.Add(characters[10]);
+                return picks;
+            }
+            else
+            {
+                picks.Add(characters[7]);
+                picks.Add(characters[8]); //the yanagiya2hell character
+                picks.Add(characters[10]);
+                return picks;
+            }
+        }
         else if (day == 4) 
-        { start = 9; end = 11; }
+        { start = 11; end = 13; }
 
         for (int i = start; i < end && i < characters.Count; i++)
             picks.Add(characters[i]);

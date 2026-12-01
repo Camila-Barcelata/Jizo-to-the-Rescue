@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 66
   isTengu: 1
-  Destination: 1
+  Destination: 0
   introLines:
   - character_text: "Yoo-hoo Jizo! It\u2019s nice so to see you. "
     baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -28,23 +28,23 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   hellLines:
   - character_text: "You\u2019re no better than Raiko, the samurai who killed me. All just men who think they can do whatever they please."
-    baseSprite: {fileID: 4078593789030537479, guid: b2706784e480043ceab5e7048ba28453, type: 3}
+    baseSprite: {fileID: -5909107285007214792, guid: d0fb6dc7faf2b5b46afb05140fcd7301, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "You may be sending me to Hell, but I\u2019ll be back, and I\u2019ll MAKE you regret this. I\u2019ll chop your head off, and eat it too, just like the nineteen hundred and ninety I\u2019ve already eaten.  "
-    baseSprite: {fileID: 4078593789030537479, guid: b2706784e480043ceab5e7048ba28453, type: 3}
+    baseSprite: {fileID: -4898977347256189267, guid: 280ecf63e1c01e345ba732948733d274, type: 3}
     mouthSprite: {fileID: 0}
   humanLines:
   - character_text: "Ha! You\u2019re not the first to be bewitched by my good looks."
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: -5909107285007214792, guid: d0fb6dc7faf2b5b46afb05140fcd7301, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "You truly think I\u2019m some innocent girl from Kitayama? If only the samurai who killed me had been as foolish as you."
-    baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
+    baseSprite: {fileID: -5909107285007214792, guid: d0fb6dc7faf2b5b46afb05140fcd7301, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Thanks to you, me and my spider children will continue to seduce and eat men for hundreds of years to come.
-    baseSprite: {fileID: 4078593789030537479, guid: b2706784e480043ceab5e7048ba28453, type: 3}
+    baseSprite: {fileID: -5909107285007214792, guid: d0fb6dc7faf2b5b46afb05140fcd7301, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Good luck sending souls to their right places. If you were tricked THIS easily, I doubt Enma has much hope for you.
-    baseSprite: {fileID: 4078593789030537479, guid: b2706784e480043ceab5e7048ba28453, type: 3}
+    baseSprite: {fileID: -4898977347256189267, guid: 280ecf63e1c01e345ba732948733d274, type: 3}
     mouthSprite: {fileID: 0}
   heavenLines: []
   CharacterNodes:
@@ -71,7 +71,7 @@ MonoBehaviour:
         nextID: openeddoor
       - answer_text: "That\u2019s horrible!"
         nextID: nevermind
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -83,7 +83,7 @@ MonoBehaviour:
       answers:
       - answer_text: (...I don't think she'll give me more information)
         nextID: IntroductionText
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -95,7 +95,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: openeddoor2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -107,7 +107,7 @@ MonoBehaviour:
       answers:
       - answer_text: Why do you think you ended up here, in Hell?
         nextID: perfectbuddhist
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -119,7 +119,7 @@ MonoBehaviour:
       answers:
       - answer_text: Wanted to what?
         nextID: suspicioussilence
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -131,7 +131,7 @@ MonoBehaviour:
       answers:
       - answer_text: (I think I've heard enough.)
         nextID: IntroductionText
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -143,7 +143,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: perfectbuddhist2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -155,7 +155,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: perfectbuddhist3
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -169,7 +169,7 @@ MonoBehaviour:
         nextID: beautifulisasin
       - answer_text: 'It seems your story is fairly straightforward, then. Is there anything else you have to share with me? '
         nextID: worthyourwhile
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -181,7 +181,7 @@ MonoBehaviour:
       answers:
       - answer_text: (I think I've heard enough.)
         nextID: IntroductionText
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -193,7 +193,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: worthyourwhile2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 0
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}
@@ -205,7 +205,7 @@ MonoBehaviour:
       answers:
       - answer_text: (I think I've heard enough.)
         nextID: IntroductionText
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -5787922849853237297, guid: 212e747dce7704249b8aef99323786fb, type: 3}

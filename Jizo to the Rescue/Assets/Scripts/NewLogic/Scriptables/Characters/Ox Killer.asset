@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 68
   isTengu: 0
-  Destination: 3
+  Destination: 1
   introLines:
   - character_text: Oh, Boddhisattva Jizo, please spare me!
     baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}
@@ -96,7 +96,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: hearmeout2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}
@@ -108,7 +108,7 @@ MonoBehaviour:
       answers:
       - answer_text: (It seems I won't get any more information here.)
         nextID: violationofprecepts
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}
@@ -205,9 +205,9 @@ MonoBehaviour:
       nodeID: respectanddignity4
       answers:
       - answer_text: Took you long enough...
-        nextID: secondchangeending
+        nextID: secondchanceending
       - answer_text: And what did you do once you woke up?
-        nextID: onceyouwokeupending
+        nextID: ending
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
@@ -219,7 +219,7 @@ MonoBehaviour:
       nodeID: secondchanceending
       answers:
       - answer_text: '[Keep listening]'
-        nextID: secondchangeending2
+        nextID: secondchanceending2
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
@@ -231,7 +231,7 @@ MonoBehaviour:
       nodeID: secondchanceending2
       answers:
       - answer_text: '[Keep listening]'
-        nextID: secondchangeending3
+        nextID: secondchanceending3
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
@@ -256,7 +256,7 @@ MonoBehaviour:
       answers:
       - answer_text: (It seems I won't get any more information here.)
         nextID: IntroductionText
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}

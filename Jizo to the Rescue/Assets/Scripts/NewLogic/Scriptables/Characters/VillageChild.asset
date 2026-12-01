@@ -14,17 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 20
   isTengu: 0
-  Destination: 0
+  Destination: 2
   introLines:
   - character_text: ....Hello? Where am I?
     baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
   - character_text: "Jizo, I promise that I didn\u2019t mean to burn my village down. "
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "Maybe I should stay here in Hell, but it looks so scary...what\u2019s going to happen to me, Jizo?"
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
     mouthSprite: {fileID: 0}
   hellLines:
   - character_text: ....
@@ -72,7 +72,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: maekake2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -84,7 +84,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: maekake3
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -96,7 +96,7 @@ MonoBehaviour:
       answers:
       - answer_text: 'Thank you for the maekake, my child. '
         nextID: peoplescreaming
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -132,7 +132,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: peoplescreaming2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -146,7 +146,7 @@ MonoBehaviour:
         nextID: upsetmother
       - answer_text: Don't listen to those, focus on me.
         nextID: rememberclearly
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -158,7 +158,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: upsetmother2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -170,7 +170,7 @@ MonoBehaviour:
       answers:
       - answer_text: I'm sure she wouldn't be.
         nextID: dideverythingright
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -182,7 +182,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: dideverythingright2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -194,7 +194,7 @@ MonoBehaviour:
       answers:
       - answer_text: (...It seems I won't get any more information here.)
         nextID: peoplescreaming
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -206,7 +206,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: rememberclearly2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -218,7 +218,7 @@ MonoBehaviour:
       answers:
       - answer_text: Why don't you try?
         nextID: verybright&red
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -230,7 +230,7 @@ MonoBehaviour:
       answers:
       - answer_text: And then?
         nextID: myfault
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -242,7 +242,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: myfault2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -254,7 +254,7 @@ MonoBehaviour:
       answers:
       - answer_text: How could it have been?
         nextID: beginstocry
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -266,7 +266,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: beginstocry2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -280,7 +280,7 @@ MonoBehaviour:
         nextID: deservetobehere
       - answer_text: ...
         nextID: ikilledeveryone
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -292,7 +292,7 @@ MonoBehaviour:
       answers:
       - answer_text: (...It seems as though I won't get any more information.)
         nextID: IntroductionText
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -304,7 +304,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: ikilledeveryone2
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
@@ -316,7 +316,7 @@ MonoBehaviour:
       answers:
       - answer_text: (...It seems like I won't get any more information here.)
         nextID: IntroductionText
-      markedGrey: 0
+      markedGrey: 1
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
