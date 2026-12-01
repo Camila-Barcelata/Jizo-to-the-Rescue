@@ -121,28 +121,6 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: lotus_frame0000_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1135
-        width: 65
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 47eb8a73a99d444b0800000000000000
-      internalID: -5456997592084201868
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: lotus_frame0000_1
       rect:
         serializedVersion: 2
@@ -151,7 +129,7 @@ TextureImporter:
         width: 1299
         height: 1313
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -164,33 +142,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: lotus_frame0000_2
-      rect:
-        serializedVersion: 2
-        x: 1938
-        y: 1139
-        width: 62
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 35fbdc95c1811e850800000000000000
-      internalID: 6404426655142362963
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: cb7c2c2264579d14d9e40c2adea55ed2
     internalID: 0
     vertices: []
     indices: 

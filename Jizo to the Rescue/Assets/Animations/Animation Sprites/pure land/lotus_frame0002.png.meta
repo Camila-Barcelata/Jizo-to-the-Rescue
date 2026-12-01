@@ -124,50 +124,6 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: lotus_frame0002_0
-      rect:
-        serializedVersion: 2
-        x: 974
-        y: 1618
-        width: 49
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 91649f583e4421500800000000000000
-      internalID: 365430263766402585
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: lotus_frame0002_1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1135
-        width: 65
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42203ee3e35328870800000000000000
-      internalID: 8683561572983046692
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: lotus_frame0002_2
       rect:
         serializedVersion: 2
@@ -176,7 +132,7 @@ TextureImporter:
         width: 1748
         height: 1180
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -189,33 +145,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: lotus_frame0002_3
-      rect:
-        serializedVersion: 2
-        x: 1938
-        y: 1139
-        width: 62
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 84fe77f8702230ce0800000000000000
-      internalID: -1440270039961309368
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e58d1e8191c449241a7e7622f9044cb1
     internalID: 0
     vertices: []
     indices: 

@@ -35,7 +35,8 @@ public class theInterviewScontroller : MonoBehaviour
     [SerializeField] Sprite hellSprite;
     [SerializeField] Sprite humanSprite;
     [SerializeField] Sprite heavenSprite;
-    [SerializeField] Animator judgementAnimator;
+    // [SerializeField] Animator judgementAnimator;
+    [SerializeField] UIImageAnimation imageAnimation;
 
 
     [Header("CaseFile")]
@@ -87,11 +88,18 @@ public class theInterviewScontroller : MonoBehaviour
 
 
     void Start()  // <-- NEW METHOD
-{
-    //Realmimage.sprite = hellSprite;
-    theGAMEMANAGER.Instance.interviewController = this;
-    theGAMEMANAGER.Instance.StartDay();
-}
+    {
+        //Realmimage.sprite = hellSprite;
+        theGAMEMANAGER.Instance.interviewController = this;
+        theGAMEMANAGER.Instance.StartDay();
+    }
+    void Update()
+    {
+        if(imageAnimation.isDone)
+        {
+            Realmimage.gameObject.SetActive(false);
+        }
+    }
  
     // ---------- Interview ---------- <3
  
@@ -141,6 +149,7 @@ public class theInterviewScontroller : MonoBehaviour
             case Stage.Judgment:
                 PlayJudgementAnimation();
                 // ShowJudgmentImage(); // judgment dialogue is over
+                
                 break;
         }
     }
@@ -240,22 +249,23 @@ public class theInterviewScontroller : MonoBehaviour
      //handle judgment animations!!
     void PlayJudgementAnimation()
     {
-        hellSprite=null;
-        Realmimage.sprite = hellSprite;
-        if (chosenRealm == Realm.Hell)
-        {
-            judgementAnimator.SetTrigger("hellAnimTrig");
-        }
-        else if (chosenRealm == Realm.Human)
-        {
-            judgementAnimator.SetTrigger("humanAnimTrig");
-        }
-        else
-        {
-            judgementAnimator.SetTrigger("pureAnimTrig");
-        }
- 
+        // hellSprite=null;
+        // Realmimage.sprite = hellSprite;
+        // if (chosenRealm == Realm.Hell)
+        // {
+        //     judgementAnimator.SetTrigger("hellAnimTrig");
+        // }
+        // else if (chosenRealm == Realm.Human)
+        // {
+        //     judgementAnimator.SetTrigger("humanAnimTrig");
+        // }
+        // else
+        // {
+        //     judgementAnimator.SetTrigger("pureAnimTrig");
+        // }
         Realmimage.gameObject.SetActive(true);
+        imageAnimation.StartAnimation(chosenRealm);
+ 
         nextButton.SetActive(true);
         judgementButton.gameObject.SetActive(false);
     }

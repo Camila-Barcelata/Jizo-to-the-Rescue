@@ -27,7 +27,19 @@ MonoBehaviour:
   - character_text: "I\u2019ve got a lot to think about as it is... ha."
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  person1GoodLines: []
+  person1GoodLines:
+  - character_text: You let the monk free, I see.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: "I mean, he was a monk, so it\u2019s definitely understandable why you did that."
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: 'Still... being unfaithful the way he was... '
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: Ever think that we always have to let the most despicable people free just cause of their karma?
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
   person2BadLines: []
   person2GoodLines: []
   person3BadLines: []

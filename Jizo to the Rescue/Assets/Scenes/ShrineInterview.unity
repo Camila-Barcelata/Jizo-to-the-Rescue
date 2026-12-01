@@ -2375,6 +2375,7 @@ GameObject:
   - component: {fileID: 614949000}
   - component: {fileID: 614948999}
   - component: {fileID: 614949001}
+  - component: {fileID: 614949002}
   m_Layer: 0
   m_Name: InterviewController
   m_TagString: Untagged
@@ -2404,7 +2405,7 @@ MonoBehaviour:
   hellSprite: {fileID: -1746635912284284193, guid: 441b577a1e45346a689da27d7a7898ab, type: 3}
   humanSprite: {fileID: -6139317666516262386, guid: f717dffbc4b6d44428f5811d2cd4ec1c, type: 3}
   heavenSprite: {fileID: 7295422636866266320, guid: 52875df5b0e4e46518c397b8656bdb8d, type: 3}
-  judgementAnimator: {fileID: 548649589}
+  imageAnimation: {fileID: 614949002}
   caseFile: {fileID: 326030459}
   helpButton2: {fileID: 793651446}
   judgementButton: {fileID: 1882972422}
@@ -2446,6 +2447,45 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &614949002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 614948998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad47dc3280927da4c994835d09ccebd1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIImageAnimation
+  hellFrames:
+  - {fileID: -6385261408007212355, guid: 67b61b09be565ef438f7ce31fa4f09d3, type: 3}
+  - {fileID: -3984989482025599148, guid: 8d3e26da32da5ae4eb2bceaba24f062a, type: 3}
+  - {fileID: -6602214940213424082, guid: be36b9655a37e6548ab002e85429e191, type: 3}
+  - {fileID: 6309485820578550533, guid: 9e719bdf7264c874491818f9a2d192f6, type: 3}
+  - {fileID: -5268320279044074465, guid: fc56c5bab1cd94b49ae309729e9fea44, type: 3}
+  - {fileID: -8689090070429170334, guid: 50fa6c53cd2420642914f16a4127d23b, type: 3}
+  - {fileID: 5877879001456889151, guid: a0ca95f50ad8c7e43ba186a96836b531, type: 3}
+  - {fileID: -1699718912387679856, guid: fd8aafad74c38e64ca22494a250d5623, type: 3}
+  - {fileID: -1578199173196405704, guid: 652e12ec838145742a77318e5de35851, type: 3}
+  - {fileID: 3663654130264265080, guid: b4fe82a3200fb0a438615d9b776e03c8, type: 3}
+  - {fileID: -7578719040979240646, guid: 231aeb03999d3bc40bbc456daf54edc8, type: 3}
+  humanFrames:
+  - {fileID: -643918991183822654, guid: 3d3acd48633df624d9f38e2716949f18, type: 3}
+  - {fileID: 8810907442329810747, guid: 1486a8a9d1394bb449222855b3a7eeb0, type: 3}
+  - {fileID: -1746559991830764668, guid: 841ddbf86acc14a4b8bbba7e45049be8, type: 3}
+  - {fileID: -6441456477574467952, guid: 9ee588797c147d340aeab390c28ce4f4, type: 3}
+  - {fileID: -1948357193778450753, guid: cc6cd05fada27474f88370a738edd4a2, type: 3}
+  heavenFrames:
+  - {fileID: -6586619199300367950, guid: c04a350740ff60f4e997fd3bdfc9d228, type: 3}
+  - {fileID: 2866616426505488710, guid: ad2a8c17cd107c443b100531b2aab5f9, type: 3}
+  - {fileID: 5022995570456125856, guid: f3385d8738cfb6d4883f2e8daeb4f6c7, type: 3}
+  - {fileID: 5041665587410465054, guid: 493882be6d7f8544498bce73d57cf50c, type: 3}
+  - {fileID: -732747800752948600, guid: 39e17d37610a7c34e8b8cf0e54749a8a, type: 3}
+  image: {fileID: 952476604}
+  animSpeed: 0.35
+  isDone: 0
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -4196,8 +4236,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 650, y: 650}
+  m_AnchoredPosition: {x: 0, y: 99}
+  m_SizeDelta: {x: 500, y: 500}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &967383284
 GameObject:
