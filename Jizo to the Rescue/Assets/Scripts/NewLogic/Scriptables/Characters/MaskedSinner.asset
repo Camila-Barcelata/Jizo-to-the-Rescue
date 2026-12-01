@@ -38,43 +38,43 @@ MonoBehaviour:
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Well, well, well
-    baseSprite: {fileID: 3040590271621785640, guid: 8a0717a23ec2c4078960eef14d50f4c0, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
   - character_text: "You\u2019ve heard everything there is to hear."
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "I\u2019m sure you\u2019ll make the right choice."
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   hellLines:
   - character_text: "H-hell?!? You\u2019re sending me back there?!?"
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "You\u2019re... a fool! B-but my letter! YOUR letter! You promised... "
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "But... I guess you didn\u2019t promise ME, huh? This is... ugh... "
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "I hope you\u2019re ready to feel the pain of denying one of Buddha\u2019s most faithful worshipers."
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   humanLines:
   - character_text: "The Human Realm?!? That isn\u2019t what I... ugh."
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "This letter specifically said I\u2019d get to go to the Pure Land!"
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "Well, no, it doesn\u2019t have my name, b-but... I have it, don\u2019t I?"
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "Whatever. I guess it\u2019s better than this battleground I was sent to by your disrespectful mentor."
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: See you.
-    baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   heavenLines: []
   CharacterNodes:
@@ -88,7 +88,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: aletter
     value:
@@ -102,7 +102,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: whatsinside
     value:
@@ -114,7 +114,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 3040590271621785640, guid: 8a0717a23ec2c4078960eef14d50f4c0, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: sassyboy
     value:
@@ -126,7 +126,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: youremember
     value:
@@ -138,7 +138,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: readit
     value:
@@ -150,7 +150,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: apologizing
     value:
@@ -162,7 +162,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: thenote
     value:
@@ -176,7 +176,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: trumpets
     value:
@@ -185,10 +185,10 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: trumpets2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: trumpets2
     value:
@@ -197,10 +197,10 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: trumpets3
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: trumpets3
     value:
@@ -209,10 +209,10 @@ MonoBehaviour:
       answers:
       - answer_text: "Sir, I couldn\u2019t even send you to the Pure Land if I wanted to."
         nextID: nopureland
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: humblebrag
     value:
@@ -226,7 +226,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: skiptheformalities
     value:
@@ -238,7 +238,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: skiptheformalities2
     value:
@@ -250,7 +250,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: trickster
     value:
@@ -262,7 +262,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: trickster2
     value:
@@ -274,7 +274,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: highmerit
     value:
@@ -286,7 +286,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: rectangles
     value:
@@ -300,7 +300,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: squares
     value:
@@ -312,7 +312,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: squares2
     value:
@@ -324,7 +324,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: squares3
     value:
@@ -336,7 +336,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: gooddeeds
     value:
@@ -348,7 +348,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: ofcourse
     value:
@@ -360,7 +360,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: explain
     value:
@@ -372,7 +372,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: ending
     value:
@@ -384,7 +384,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: nopureland
     value:
@@ -393,10 +393,10 @@ MonoBehaviour:
       answers:
       - answer_text: ...
         nextID: what
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: what
     value:
@@ -405,7 +405,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Return]'
         nextID: thenote
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}

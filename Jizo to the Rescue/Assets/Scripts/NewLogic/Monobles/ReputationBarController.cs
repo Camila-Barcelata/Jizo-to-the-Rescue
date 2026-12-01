@@ -72,7 +72,7 @@ public class ReputationBarController : MonoBehaviour
         bool TenguStatus = theDayCYCLE.dayCycleInstance.currentPerson.isTengu;
         
         if (TenguStatus){
-            return -1;
+            return 0;
         }
 
         Tier tier = GetNPCTier(NPCrep);

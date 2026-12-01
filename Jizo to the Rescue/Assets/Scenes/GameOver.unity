@@ -1151,13 +1151,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameOverDisplay
   gameoverDisplays:
   - gameoverlines:
-    - this is bad ending for tengu
-    - so sad
-    background: {fileID: 3361868113016791051, guid: bde99678f8d9b45ec8229b1833287ab0, type: 3}
+    - "While you\u2019re at your post, Enma approaches you. "
+    - 'Without a word, he grabs you by your arm and flies you far into the clouds overhead: the Pure Land.'
+    - Overlooking the once-utopic realm of peace, love, and merriment, you see the consequences of your actions firsthand.
+    - Rabid, malevolent oni run wild, harassing and assaulting the white-clothed denizens of the Pure Land.
+    - "Dozens of Bodhisattvas of all age, race, and origin attempt to hold them off, but it\u2019s clear they\u2019re fighting a losing battle."
+    - "Do you see what you\u2019ve done?"
+    - Enma... I never meant for this...
+    - "Save it. It\u2019s too late for apologies."
+    - "You\u2019ve made a grave error. Will you be able to avoid it in your next lifetime?"
+    background: {fileID: -374371655128522979, guid: e09b6af17f0f64c1e99377103ec51d88, type: 3}
   - gameoverlines:
-    - this is bad ending for rep
-    - sooo sad smh
-    background: {fileID: 3346372396129232408, guid: 884a95bb78553114f8aaf1230aef03d6, type: 3}
+    - "While you\u2019re sorting your files, you start to notice something strange."
+    - Your hand, which you were just using to flip through folders galore, begins to fade into translucency.
+    - ' The papers slip right through you as the translucency grows to cover your body. '
+    - You quickly rush back into the mortal world and gaze upon your now-decrepit temple.
+    - " Much to your dismay, you watch as the rotten wood of your temple\u2019s roof caves in on itself."
+    - "Billows of dust and debris pours down your temple\u2019s steps, streaming straight through your now almost transparent body."
+    - 'Your followers... and the world... have abandoned you. '
+    - Will you hold onto your reputation in your next lifetime?
+    background: {fileID: 6525570787077208646, guid: 146050b71ee34472a8b71a479f04ec76, type: 3}
   textBox: {fileID: 988395850}
   background: {fileID: 2097146326}
   resetButton: {fileID: 1555162956}
@@ -1209,10 +1222,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 163180999}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.5, y: 0.37498}
-  m_SizeDelta: {x: 785, y: 463.25}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0.5, y: 0.37498474}
+  m_SizeDelta: {x: 157, y: -0.75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2097146326
 MonoBehaviour:

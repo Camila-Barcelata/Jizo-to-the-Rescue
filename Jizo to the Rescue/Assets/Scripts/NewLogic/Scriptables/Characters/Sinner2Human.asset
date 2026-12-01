@@ -17,41 +17,41 @@ MonoBehaviour:
   Destination: 0
   introLines:
   - character_text: Well, well, well...
-    baseSprite: {fileID: 3040590271621785640, guid: 8a0717a23ec2c4078960eef14d50f4c0, type: 3}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
   - character_text: Boddhisattva Jizo, whatever decision you make, I will accept. Whether it be in this life or the life before it, I know I have sinned in many ways.
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: But I promise you I will do better next time!
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   hellLines:
   - character_text: '....I understand. '
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: My actions, although done with good intentions, were too disruptive.
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: But I thought you were more compassionate than this, O great Boddhisattva...
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   humanLines:
   - character_text: Thank you, my lord! I will return to the Human Realm, and no matter who I am reborn as---be it lord or peasant---
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: 'I will do my best to spread the wonderful news of your compassionate spirit. '
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   heavenLines:
   - character_text: 'Really? '
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: 'Thank you, my lord! You have finally freed me. I will no longer have to face those lords, and stand by as my village starves. '
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: I promise I will find a way to repay your for this great mercy. Thank you, Boddhisattva Jizo!
-    baseSprite: {fileID: 0}
+    baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
     mouthSprite: {fileID: 0}
   CharacterNodes:
   - key: IntroductionText
@@ -64,7 +64,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: humanhavewemet
     value:
@@ -78,7 +78,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: humanmistookforlord
     value:
@@ -90,7 +90,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: humanmaybeinapastlife
     value:
@@ -102,7 +102,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: (humanallknowing)
     value:
@@ -114,7 +114,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: "humanwouldn\u2019tyouliketoknow"
     value:
@@ -126,7 +126,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: stealingfromrich
     value:
@@ -138,7 +138,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: sitby
     value:
@@ -150,7 +150,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: sitby2
     value:
@@ -164,7 +164,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: forgoodcause
     value:
@@ -176,7 +176,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: hownoble
     value:
@@ -188,7 +188,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: hownoble2
     value:
@@ -200,7 +200,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: upsetswayofthings
     value:
@@ -212,7 +212,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: greatergood
     value:
@@ -224,7 +224,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: pleasehavemercy
     value:
@@ -236,7 +236,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: pleasehavemercy2
     value:
@@ -248,7 +248,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: pleasehavemercy3
     value:
@@ -260,7 +260,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   - key: pleasehavemercy4
     value:
@@ -272,7 +272,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 0}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   caseFile:
     characterName: Ado Matagoro

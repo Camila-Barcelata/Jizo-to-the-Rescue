@@ -32,6 +32,7 @@ public class UIImageAnimation : MonoBehaviour
             sprites = heavenFrames;
             break;
         }
+        index = 0; 
         isDone = false;
         StartCoroutine(StartAnim());
     }

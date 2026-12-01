@@ -14,54 +14,60 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 56
   isTengu: 1
-  Destination: 3
+  Destination: 0
   introLines:
   - character_text: Bodhisattva Jizo. I am Mokuren, a disciple of Buddha.
-    baseSprite: {fileID: 7214012709929518844, guid: 6537f51cc8cf9e2499f878c0d6e867d6, type: 3}
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "Behind me is my mother. I will not deceive you\u2014she is a ghoul."
-    baseSprite: {fileID: 7214012709929518844, guid: 6537f51cc8cf9e2499f878c0d6e867d6, type: 3}
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Despite this, I beg of thee, send her to the Human Realm. I have prayed for her, offered the Bodhisattvas my devotion, and overall followed the holy values.
-    baseSprite: {fileID: 7214012709929518844, guid: 6537f51cc8cf9e2499f878c0d6e867d6, type: 3}
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "Did you ask Which Bodhisattvas? I... fail to see how that\u2019s relevant..."
-    baseSprite: {fileID: 7214012709929518844, guid: 6537f51cc8cf9e2499f878c0d6e867d6, type: 3}
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Ahem. I am not here to be judged. Be wise with how you treat her.
-    baseSprite: {fileID: 7214012709929518844, guid: 6537f51cc8cf9e2499f878c0d6e867d6, type: 3}
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
   - character_text: "My lord... you\u2019ve heard everything I have to say. You know of my misdeeds. If you believe I am-cough-still deserving of damnation, do what you must."
-    baseSprite: {fileID: 5463692866663782318, guid: c02790f950f18e94482bc319426dec93, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: I apologize, Bodhisattva, if my son gives you trouble for your decision. I have... cough... come to accept that your judgment is fair and just.
-    baseSprite: {fileID: 5463692866663782318, guid: c02790f950f18e94482bc319426dec93, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   hellLines:
   - character_text: "Ah... I see. If that is your final decision-cough-I suppose I can\u2019t do anything to change your mind."
-    baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "I understand why you\u2019re doing this. Hopefully we meet again under different circumstances, my lord."
-    baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "Tell my son I\u2019ll be okay for me, will you?"
-    baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   humanLines:
   - character_text: "R-cough-really, my lord? If that\u2019s your decision, I am be forever grateful. "
-    baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "You truly are a merciful Bodhisattva. I\u2019m sure my son will be pleased to know of your verdict. "
-    baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: I apologize if your doing this results in any sort of punishment because of what I am... I know your mentor probably wanted me to stay in Hell.
-    baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: But anyhow... I hope I get to meet you again, Jizo.
-    baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
     mouthSprite: {fileID: 0}
-  heavenLines: []
+  heavenLines:
+  - character_text: REALLY? I mean really My Lord? I...
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: Thank you...haha! Thank you so much! I will never forget this!
+    baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
+    mouthSprite: {fileID: 0}
   CharacterNodes:
   - key: IntroductionText
     value:
@@ -75,7 +81,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: Compassion
     value:
@@ -87,7 +93,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: BirthSon
     value:
@@ -101,7 +107,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: Kushin
     value:
@@ -113,7 +119,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: HusbandKar
     value:
@@ -125,7 +131,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: PrayerPower
     value:
@@ -139,7 +145,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: Diffdo
     value:
@@ -151,7 +157,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: templepower
     value:
@@ -163,7 +169,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: SonDie
     value:
@@ -177,7 +183,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: ending
     value:
@@ -189,7 +195,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: NoSecond
     value:
@@ -201,7 +207,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: CoughGaki
     value:
@@ -213,7 +219,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: MentorMean
     value:
@@ -225,7 +231,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: WheezeSound
     value:
@@ -237,7 +243,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: Powerful
     value:
@@ -249,7 +255,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   - key: NoLord
     value:
@@ -261,7 +267,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 7dea8bdc66a774643be54315673e07bc, type: 3}
+      baseSprite: {fileID: 21300000, guid: c02790f950f18e94482bc319426dec93, type: 3}
       mouthSprite: {fileID: 0}
   caseFile:
     characterName: Lady Kanrobon

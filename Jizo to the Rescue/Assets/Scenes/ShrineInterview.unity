@@ -1488,8 +1488,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -40}
-  m_SizeDelta: {x: 291.68, y: 402.812}
+  m_AnchoredPosition: {x: 2.6455, y: 16.933}
+  m_SizeDelta: {x: 296.968, y: 404.574}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &329545770
 MonoBehaviour:
@@ -3031,8 +3031,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 9.847351}
-  m_SizeDelta: {x: 646.30096, y: 954.5604}
+  m_AnchoredPosition: {x: 14.285, y: -52.22}
+  m_SizeDelta: {x: 548.654, y: 830.43}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &715969973
 GameObject:
@@ -3420,11 +3420,14 @@ MonoBehaviour:
       highlight: {fileID: 0}
     - lines:
       - Make sure to keep a watchful eye on your reputation bar here!
+      - The reputation value will fluctuate depending on the KARMIC VALUE of the interviewee. The higher the value, the further the effect.
+      - People with larger values should theoretically go to better places, naturally the opposite is true as well.
       - If it gets too low, I'm afraid you won't be able to continue judging.
       coords: {x: -150, y: 150}
       highlight: {fileID: 0}
     - lines:
       - You can rereview characters' case files here if you need more information.
+      - And here you can check on the state of your temple.
       coords: {x: 400, y: 250}
       highlight: {fileID: 0}
     - lines:
@@ -4235,8 +4238,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 99}
-  m_SizeDelta: {x: 500, y: 500}
+  m_AnchoredPosition: {x: 14.285, y: 5.9656}
+  m_SizeDelta: {x: 641.9, y: 480.471}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &967383284
 GameObject:
@@ -4852,7 +4855,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -374371655128522979, guid: 712385407e1e56544af19f7ebb646248, type: 3}
+  m_Sprite: {fileID: -374371655128522979, guid: e09b6af17f0f64c1e99377103ec51d88, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8523,9 +8526,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Temple
   templeSprites:
-  - {fileID: -2776806530142383596, guid: 45921de93ebfc438baa2d4f55d9155ad, type: 3}
-  - {fileID: -7655648638749899891, guid: fbaba6693cdbb47d78d7a640101d5aaa, type: 3}
-  - {fileID: -6313336670576203369, guid: 31a0347f1796949c58869acd658966f9, type: 3}
+  - {fileID: 5902047100849838135, guid: eacca7bedbbc7406ea83e06cdb16a409, type: 3}
+  - {fileID: -7726056130580552349, guid: 3ec4e4926b83e4a8281a55e0589f8503, type: 3}
+  - {fileID: 6525570787077208646, guid: 146050b71ee34472a8b71a479f04ec76, type: 3}
   templeImageObj: {fileID: 611526357}
 --- !u!1 &2081705487
 GameObject:
