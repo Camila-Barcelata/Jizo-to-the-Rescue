@@ -204,7 +204,7 @@ MonoBehaviour:
       mouthSprite: {fileID: 0}
   - key: trumpets3
     value:
-      character_text: Ahh... I can hear the trumpets and singing already!
+      character_text: Ahh... I can hear the flutes and cymbals already!
       nodeID: trumpets3
       answers:
       - answer_text: "Sir, I couldn\u2019t even send you to the Pure Land if I wanted to."
@@ -408,7 +408,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 6953608785187085399, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
+      baseSprite: {fileID: 21300000, guid: f582ee2e209b40a458602ed540dadcf3, type: 3}
       mouthSprite: {fileID: 0}
   caseFile:
     characterName: Ado Matagoro

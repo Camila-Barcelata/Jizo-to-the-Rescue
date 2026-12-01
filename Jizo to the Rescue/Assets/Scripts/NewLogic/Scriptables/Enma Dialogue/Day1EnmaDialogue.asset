@@ -131,7 +131,7 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   person2GoodLines:
   - personTalking: Enma
-    character_text: You let a Tengu into the Human Realm today...
+    character_text: You let a Oni into the Human Realm today...
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
@@ -143,7 +143,7 @@ MonoBehaviour:
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
-    character_text: You can only afford to miss one more Tengu. Any more... and I may be forced to remove you from this position, as much as I hate to say it.
+    character_text: You can only afford to miss two more Oni. Any more... and I may be forced to remove you from this position, as much as I hate to say it.
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Jizo
