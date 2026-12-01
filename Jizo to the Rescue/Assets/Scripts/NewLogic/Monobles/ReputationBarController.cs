@@ -86,9 +86,9 @@ public class ReputationBarController : MonoBehaviour
             else if(tier == Tier.Mid)
                 return 1;
             else if(tier == Tier.High)
-                return -0.5f;
+                return 0.5f;
             else 
-                return 0;
+                return 1;
         }
         if (NPCrealm == Realm.Hell)
         {

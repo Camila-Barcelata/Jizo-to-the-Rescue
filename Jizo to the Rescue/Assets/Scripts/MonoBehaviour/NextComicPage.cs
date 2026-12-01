@@ -19,7 +19,12 @@ public class NextComicPage : MonoBehaviour
         try
         {
             pagesIndex ++;
+            if(pagesIndex >= pageImages.Length)
+            {
+                SceneManager.LoadScene("ShrineInterview");
+            }
             pageImages[pagesIndex].SetActive(true);
+
         }
         catch(IndexOutOfRangeException indexOutOfRangeException)
         {

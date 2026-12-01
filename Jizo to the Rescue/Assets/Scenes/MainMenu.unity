@@ -149,7 +149,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuController
   arrowSprite: {fileID: 53762198}
-  xOffset: 160
+  xOffset: 100
 --- !u!4 &40768552
 Transform:
   m_ObjectHideFlags: 0
@@ -199,8 +199,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 157.55371, y: 75.24863}
-  m_SizeDelta: {x: 104.2422, y: 50}
+  m_AnchoredPosition: {x: 105, y: 75}
+  m_SizeDelta: {x: 35.2503, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &53762199
 MonoBehaviour:
@@ -222,7 +222,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 8377094887882213773, guid: 8c4d1cfbf4664624c88eb26db2da96ff, type: 3}
+  m_Sprite: {fileID: -1033766676993296678, guid: e56abad29081f8b4c9c0f3c61e8cd0e2, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
