@@ -1,0 +1,328 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f395e524722d44617a6d4bfd8d66ee5c, type: 3}
+  m_Name: VillageChild
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
+  karmicMerit: 20
+  isTengu: 0
+  Destination: 0
+  introLines:
+  - character_text: ....Hello? Where am I?
+    baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+    mouthSprite: {fileID: 0}
+  finalLines:
+  - character_text: "Jizo, I promise that I didn\u2019t mean to burn my village down. "
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  - character_text: "Maybe I should stay here in Hell, but it looks so scary...what\u2019s going to happen to me, Jizo?"
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  hellLines:
+  - character_text: ....
+    baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+    mouthSprite: {fileID: 0}
+  humanLines:
+  - character_text: ...
+    baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+    mouthSprite: {fileID: 0}
+  heavenLines:
+  - character_text: ....
+    baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+    mouthSprite: {fileID: 0}
+  CharacterNodes:
+  - key: IntroductionText
+    value:
+      character_text: ....Hello? Where am I?
+      nodeID: IntroductionText
+      answers:
+      - answer_text: Hello, little one.
+        nextID: whoareyou
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: whoareyou
+    value:
+      character_text: Who are you?
+      nodeID: whoareyou
+      answers:
+      - answer_text: My name is Jizo.
+        nextID: maekake
+      - answer_text: My name is Jizo. And who might you be?
+        nextID: hiroshi
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: maekake
+    value:
+      character_text: "Jizo? Oh, you must be the Boddhisattva Jizo. I\u2019ve heard of you before!"
+      nodeID: maekake
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: maekake2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: maekake2
+    value:
+      character_text: Mother and I made a maekake, a red apron, for  one of your statues once.
+      nodeID: maekake2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: maekake3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: maekake3
+    value:
+      character_text: "That\u2019s so funny, you look just like them!"
+      nodeID: maekake3
+      answers:
+      - answer_text: 'Thank you for the maekake, my child. '
+        nextID: peoplescreaming
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: hiroshi
+    value:
+      character_text: " My name is Hiroshi! I\u2019ve heard of you before! I heard you protect children like me."
+      nodeID: hiroshi
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: hiroshi2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: hiroshi2
+    value:
+      character_text: '  I made you a maekake, a red apron, for one of your statues with my mother! Did you like it?'
+      nodeID: hiroshi2
+      answers:
+      - answer_text: 'Thank you for the maekake, my child.  '
+        nextID: peoplescreaming
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: peoplescreaming
+    value:
+      character_text: "You\u2019re welcome!"
+      nodeID: peoplescreaming
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: peoplescreaming2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: peoplescreaming2
+    value:
+      character_text: "But, Boddhisattva, do you know where we are? It\u2019s awfully dark and scary, and I hear lots of strange noises....are those people screaming?"
+      nodeID: peoplescreaming2
+      answers:
+      - answer_text: ...Yes, they are. We are in Hell.
+        nextID: upsetmother
+      - answer_text: Don't listen to those, focus on me.
+        nextID: rememberclearly
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: upsetmother
+    value:
+      character_text: "Hell? Mother told me that\u2019s where all the bad people go. People who eat meat, and are mean to animals, and don\u2019t make maekake like I did."
+      nodeID: upsetmother
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: upsetmother2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: upsetmother2
+    value:
+      character_text: How did I get here? Oh no, Mother would be so upset with me!
+      nodeID: upsetmother2
+      answers:
+      - answer_text: I'm sure she wouldn't be.
+        nextID: dideverythingright
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: dideverythingright
+    value:
+      character_text: "But you\u2019ve never met my mother before. She wanted nothing more than for me to go to the Pure Land."
+      nodeID: dideverythingright
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: dideverythingright2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: dideverythingright2
+    value:
+      character_text: "That\u2019s why she made sure I did everything right: I never ate meat, and I even made that maekake for your statue because she told me to!"
+      nodeID: dideverythingright2
+      answers:
+      - answer_text: (...It seems I won't get any more information here.)
+        nextID: peoplescreaming
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rememberclearly
+    value:
+      character_text: ....Ok.
+      nodeID: rememberclearly
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: rememberclearly2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rememberclearly2
+    value:
+      character_text: "But the screaming is reminding me of something.....I feel like it just happened, but I can\u2019t remember very clearly..."
+      nodeID: rememberclearly2
+      answers:
+      - answer_text: Why don't you try?
+        nextID: verybright&red
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: verybright&red
+    value:
+      character_text: Ummm...it was very bright, and very red, and there was lots of screaming, just like there is here.
+      nodeID: verybright&red
+      answers:
+      - answer_text: And then?
+        nextID: myfault
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: myfault
+    value:
+      character_text: I remember now! There were flames everywhere. All of the houses in my village were completely covered in fire.
+      nodeID: myfault
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: myfault2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: myfault2
+    value:
+      character_text: '  ....And it was MY fault!'
+      nodeID: myfault2
+      answers:
+      - answer_text: How could it have been?
+        nextID: beginstocry
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: beginstocry
+    value:
+      character_text: 'I was the one who lit the fire in the first place! I was playing with a sticks from the fire, and then the flames caught... '
+      nodeID: beginstocry
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: beginstocry2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: beginstocry2
+    value:
+      character_text: '*begins to cry*'
+      nodeID: beginstocry2
+      answers:
+      - answer_text: Please don't cry! Everything will be alright.
+        nextID: deservetobehere
+      - answer_text: ...
+        nextID: ikilledeveryone
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: deservetobehere
+    value:
+      character_text: 'Are you sure? But I burned down my ENTIRE village. I deserve to be here! '
+      nodeID: deservetobehere
+      answers:
+      - answer_text: (...It seems as though I won't get any more information.)
+        nextID: IntroductionText
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: ikilledeveryone
+    value:
+      character_text: Please Boddhisattva Jizo, I promise it was a mistake!
+      nodeID: ikilledeveryone
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: ikilledeveryone2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: ikilledeveryone2
+    value:
+      character_text: ....But I killed everyone in my family...maybe I SHOULD be like those screaming people....
+      nodeID: ikilledeveryone2
+      answers:
+      - answer_text: (...It seems like I won't get any more information here.)
+        nextID: IntroductionText
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -6927259670506710092, guid: c1e79e18cc62e1044b77fea0d9494302, type: 3}
+      mouthSprite: {fileID: 0}
+  caseFile:
+    characterName: Hiroshi
+    characterAge: 6
+    karmicMerit: 20
+    reasons: The son of a devout and pious mother, Hiroshi has been a perfectly obedient child for his first six years of life. But, one day, while playing with a stick from the fireplace, he accidentally burnt his entire village to the ground.

@@ -1,0 +1,281 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f395e524722d44617a6d4bfd8d66ee5c, type: 3}
+  m_Name: Sinner2Human
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
+  karmicMerit: 20
+  isTengu: 0
+  Destination: 0
+  introLines:
+  - character_text: Well, well, well...
+    baseSprite: {fileID: 3040590271621785640, guid: 8a0717a23ec2c4078960eef14d50f4c0, type: 3}
+    mouthSprite: {fileID: 0}
+  finalLines:
+  - character_text: Boddhisattva Jizo, whatever decision you make, I will accept. Whether it be in this life or the life before it, I know I have sinned in many ways.
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  - character_text: But I promise you I will do better next time!
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  hellLines:
+  - character_text: '....I understand. '
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  - character_text: My actions, although done with good intentions, were too disruptive.
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  - character_text: But I thought you were more compassionate than this, O great Boddhisattva...
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  humanLines:
+  - character_text: Thank you, my lord! I will return to the Human Realm, and no matter who I am reborn as---be it lord or peasant---
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  - character_text: 'I will do my best to spread the wonderful news of your compassionate spirit. '
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  heavenLines:
+  - character_text: 'Really? '
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  - character_text: 'Thank you, my lord! You have finally freed me. I will no longer have to face those lords, and stand by as my village starves. '
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  - character_text: I promise I will find a way to repay your for this great mercy. Thank you, Boddhisattva Jizo!
+    baseSprite: {fileID: 0}
+    mouthSprite: {fileID: 0}
+  CharacterNodes:
+  - key: IntroductionText
+    value:
+      character_text: Well, well well...
+      nodeID: IntroductionText
+      answers:
+      - answer_text: Ummm, have we met?
+        nextID: humanhavewemet
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: humanhavewemet
+    value:
+      character_text: No, why would you think that?
+      nodeID: humanhavewemet
+      answers:
+      - answer_text: ....No reason.
+        nextID: humanmistookforlord
+      - answer_text: "I\u2019m pretty sure we\u2019ve met. "
+        nextID: humanmaybeinapastlife
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: humanmistookforlord
+    value:
+      character_text: "I mean, I HAVE been told I have one of those aristocratic-looking faces. Maybe you mistook me for a lord, I wouldn\u2019t blame you."
+      nodeID: humanmistookforlord
+      answers:
+      - answer_text: "I\u2019m pretty sure we\u2019ve met. "
+        nextID: humanmaybeinapastlife
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: humanmaybeinapastlife
+    value:
+      character_text: "Well, I don\u2019t remember you. Maybe in a past life? But I can\u2019t remember my past lives, so how could I tell you?"
+      nodeID: humanmaybeinapastlife
+      answers:
+      - answer_text: '... '
+        nextID: "humanwouldn\u2019tyouliketoknow"
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: (humanallknowing)
+    value:
+      character_text: What are you talking about? Man, Jizo, I thought Boddhisattvas were supposed to be all-knowing.
+      nodeID: (humanallknowing)
+      answers:
+      - answer_text: '... '
+        nextID: "humanwouldn\u2019tyouliketoknow"
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: "humanwouldn\u2019tyouliketoknow"
+    value:
+      character_text: "Whatever. I mean, I guess that\u2019s rude of me to say. Would you like to here how I got here?  "
+      nodeID: "humanwouldn\u2019tyouliketoknow"
+      answers:
+      - answer_text: Of course.
+        nextID: stealingfromrich
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: stealingfromrich
+    value:
+      character_text: 'Well, I spent my life stealing from the rich samurai class to help my village survive. '
+      nodeID: stealingfromrich
+      answers:
+      - answer_text: Stealing?
+        nextID: sitby
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: sitby
+    value:
+      character_text: "Yes, I know it\u2019s not the BEST thing to do....and it\u2019s probably why I ended up here."
+      nodeID: sitby
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: sitby2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: sitby2
+    value:
+      character_text: "But you can\u2019t expect me to sit by and do nothing while those arrogant samurai watch and laugh as my village starves! "
+      nodeID: sitby2
+      answers:
+      - answer_text: Arrogant? Be careful what you say...
+        nextID: forgoodcause
+      - answer_text: How noble of you.
+        nextID: hownoble
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: forgoodcause
+    value:
+      character_text: "Why should I? ...I mean, I suppose you\u2019re right. I may have broken some rules---I am a peasant, after all---but it was for a good cause! "
+      nodeID: forgoodcause
+      answers:
+      - answer_text: Even if it was, it upsets the way of things.
+        nextID: upsetswayofthings
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: hownoble
+    value:
+      character_text: 'Of course! '
+      nodeID: hownoble
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: hownoble2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: hownoble2
+    value:
+      character_text: "I mean...thank you, Boddhisattva. I wish the samurai who caught me stealing from him thought the same way. Then he wouldn\u2019t have killed me, and I wouldn\u2019t have ended up here."
+      nodeID: hownoble2
+      answers:
+      - answer_text: ...
+        nextID: itsanhonor
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: upsetswayofthings
+    value:
+      character_text: 'I know it does, but to me, it was worth it. Many samurai have cursed me as I ran away with their millet and sake, but I have no regrets. '
+      nodeID: upsetswayofthings
+      answers:
+      - answer_text: Even if it got you here?
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: greatergood
+    value:
+      character_text: Yes, even if it got me here. I have faith that you, O Compassionate Jizo, will recognize that what I did, although it upset the rules of our world, was in the name of the greater good.
+      nodeID: greatergood
+      answers:
+      - answer_text: Is there anything else you want to tell me?
+        nextID: pleasehavemercy
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: pleasehavemercy
+    value:
+      character_text: I know the way I went about my cause angered many a samurai, and created chaos and disorder.
+      nodeID: pleasehavemercy
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: pleasehavemercy2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: pleasehavemercy2
+    value:
+      character_text: But I promise you, I only did it to protect the ones I love most.
+      nodeID: pleasehavemercy2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: pleasehavemercy3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: pleasehavemercy3
+    value:
+      character_text: 'If anyone, you, Jizo, who helps the poor, weak, and suffering, should understand my plight. '
+      nodeID: pleasehavemercy3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: pleasehavemercy4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  - key: pleasehavemercy4
+    value:
+      character_text: Please have mercy on me!
+      nodeID: pleasehavemercy4
+      answers:
+      - answer_text: (It seems I won't get any more information.)
+        nextID: IntroductionText
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 0}
+      mouthSprite: {fileID: 0}
+  caseFile:
+    characterName: Ado Matagoro
+    characterAge: 35
+    karmicMerit: 15
+    reasons: 'This peasant man has spent his life stealing food and drunk from the samurai class to give to his starving village. One day, a samurai caught him stealing, and he was killed. '

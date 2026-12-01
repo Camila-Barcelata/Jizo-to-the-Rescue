@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LadyYanagiya
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 70
-  isTengu: 1
+  isTengu: 0
   Destination: 0
   introLines:
   - character_text: "Hello. My name is Lady Yanagiya. Please treat me kindly... I\u2019ve gone through so much. "

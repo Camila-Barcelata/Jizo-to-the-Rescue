@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MokurenMom
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 56
-  isTengu: 0
+  isTengu: 1
   Destination: 3
   introLines:
   - character_text: Bodhisattva Jizo. I am Mokuren, a disciple of Buddha.

@@ -13,29 +13,29 @@ MonoBehaviour:
   m_Name: MaskedSinner
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 75
-  isTengu: 1
+  isTengu: 0
   Destination: 0
   introLines:
   - character_text: This is your first fallen soul to judge, Bodhisattva Jizo.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: It will be up to you to decide where he will spend his next lifetime. Of course, after that, he'll return to the Human Realm.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Depending on where you send him, your reputation in the Human Realm as a Bodhisattva will be impacted.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: It is of utmost importance you learn as much as you can from every fallen soul that approaches you. Some may not tell you all of the information you want without you asking for it.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Additionally, you may encounter malevolent Tengu masquerading as deceased humans.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: When you suspect a soul of being a Tengu, do not, for ANY REASON, let them into the Human Realm. They will try to deceive, bribe, or threaten you. Do not let them in.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: ...good luck.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Well, well, well
     baseSprite: {fileID: 3040590271621785640, guid: 8a0717a23ec2c4078960eef14d50f4c0, type: 3}

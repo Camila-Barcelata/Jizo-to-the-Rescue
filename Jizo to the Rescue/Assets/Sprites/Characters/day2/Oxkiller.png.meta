@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 88fd2f1c25df8459bb38db1ae450502f
+guid: 906a97c89dfff4346a81314fd1044d1b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1816744532730807215
-    second: Illustration 20261013 4_0
+      213: -7342698170883598648
+    second: Oxkiller_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Illustration 20261013 4_0
+      name: Oxkiller_0
       rect:
         serializedVersion: 2
-        x: 79
-        y: 67
-        width: 942
-        height: 1786
+        x: 155
+        y: 0
+        width: 1582
+        height: 2664
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 15c72f61970a9c6e0800000000000000
-      internalID: -1816744532730807215
+      spriteID: 8c69297baee791a90800000000000000
+      internalID: -7342698170883598648
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Illustration 20261013 4_0: -1816744532730807215
+      Oxkiller_0: -7342698170883598648
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

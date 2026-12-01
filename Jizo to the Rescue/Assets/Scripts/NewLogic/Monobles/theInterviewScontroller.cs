@@ -101,6 +101,7 @@ public class theInterviewScontroller : MonoBehaviour
         person = currentPerson;
         //Realmimage.gameObject.SetActive(false);
         nextButton.SetActive(false);
+        Debug.Log("next button active? begin interview" + nextButton.activeSelf);
         resetButton.gameObject.SetActive(false);
  
         stage = Stage.Intro;
@@ -126,6 +127,7 @@ public class theInterviewScontroller : MonoBehaviour
     // Cutscene calls this whenever it runs out of lines
     public void CutsceneFinished() //i lowkey looked up list dialogue systems and how they get displayed
     {
+        Debug.Log("cutsceneFinished" + "stage: "+stage);
         switch(stage)
         {
             case Stage.Intro:
@@ -137,7 +139,8 @@ public class theInterviewScontroller : MonoBehaviour
                 break;
 
             case Stage.Judgment:
-                //ShowJudgmentImage(); // judgment dialogue is over
+                PlayJudgementAnimation();
+                // ShowJudgmentImage(); // judgment dialogue is over
                 break;
         }
     }
@@ -258,30 +261,31 @@ public class theInterviewScontroller : MonoBehaviour
     }
  
 //  //show off our potential animations!!
-//     void ShowJudgmentImage()
-//     {
-//         if (chosenRealm == Realm.Hell)
-//         {
-//             Realmimage.sprite = hellSprite;
-//         }
-//         else if (chosenRealm == Realm.Human)
-//         {
-//             Realmimage.sprite = humanSprite;
-//         }
-//         else
-//         {
-//             Realmimage.sprite = heavenSprite;
-//         }
+    // void ShowJudgmentImage()
+    // {
+    //     if (chosenRealm == Realm.Hell)
+    //     {
+    //         Realmimage.sprite = hellSprite;
+    //     }
+    //     else if (chosenRealm == Realm.Human)
+    //     {
+    //         Realmimage.sprite = humanSprite;
+    //     }
+    //     else
+    //     {
+    //         Realmimage.sprite = heavenSprite;
+    //     }
  
-//         Realmimage.gameObject.SetActive(true);
-//         nextButton.SetActive(true);
-//         judgementButton.gameObject.SetActive(false);
-//     }
+    //     Realmimage.gameObject.SetActive(true);
+    //     nextButton.SetActive(true);
+    //     judgementButton.gameObject.SetActive(false);
+    // }
 
     public void NextClicked()
     {
         Realmimage.gameObject.SetActive(false);
         nextButton.SetActive(false);
+        Debug.Log("next clicked");
         theGAMEMANAGER.Instance.AfterJudgment(); // next person, or the stat review
     }
 

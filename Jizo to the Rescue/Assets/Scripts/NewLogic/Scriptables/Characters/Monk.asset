@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f395e524722d44617a6d4bfd8d66ee5c, type: 3}
+  m_Name: Monk
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
+  karmicMerit: 50
+  isTengu: 0
+  Destination: 0
+  introLines:
+  - character_text: O, most compassionate Jizo Bosatsu! Please, have mercy upon me!
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  finalLines:
+  - character_text: "I\u2019m sure you\u2019ll send me to the right place Jizo. The right decision seems fairly obvious to me. "
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: "Don\u2019t I look like I belong in the Pure Land?"
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  hellLines:
+  - character_text: WHAT??
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: " Hell? First, that young widow turned CRAZY SNAKE LADY overreacted, and you\u2019re no better. "
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: " Forget your eyes, there\u2019s something wrong with your brain, too."
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  humanLines:
+  - character_text: '....Not as impressive as the Pure Land, but I suppose I must accept your decision. '
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: "I suppose I\u2019ll see you in the next life, Jizo Bosatsu. "
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  heavenLines:
+  - character_text: Thank you Jizo Bosatsu! FINALLY, someone recognizes me for more than just my handsome face.
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: "I mean, my handsome face AND my handsome character. I\u2019m finally going where I\u2019ve always been meant to be!"
+    baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+    mouthSprite: {fileID: 0}
+  CharacterNodes:
+  - key: IntroductionText
+    value:
+      character_text: I may be here in Hell, but I am completely innocent.
+      nodeID: IntroductionText
+      answers:
+      - answer_text: Who are you?
+        nextID: humblemonk
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: humblemonk
+    value:
+      character_text: "I go by many names. \u201Chandsome\u201D \u201Cgorgeous\u201D \u201Cthe most breathtaking man I\u2019ve ever seen\u201D are some you may have heard. "
+      nodeID: humblemonk
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: humblemonk2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: humblemonk2
+    value:
+      character_text: But in reality, I am only a humble monk, who was on the way to Kumano.
+      nodeID: humblemonk2
+      answers:
+      - answer_text: "I\u2019m not sure if I\u2019d call you the MOST breathtaking man I\u2019ve ever seen."
+        nextID: youreyes
+      - answer_text: 'A monk? '
+        nextID: devoutmonk
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: youreyes
+    value:
+      character_text: ' ...There must be something wrong with your eyes, then.'
+      nodeID: youreyes
+      answers:
+      - answer_text: (I'm not sure I'll get any more information here.)
+        nextID: humblemonk
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: devoutmonk
+    value:
+      character_text: "Yes, I\u2019m sure you\u2019re confused as to why  a devout monk such as myself has ended up here, in Hell."
+      nodeID: devoutmonk
+      answers:
+      - answer_text: I am.
+        nextID: wrongwasdonetome
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: wrongwasdonetome
+    value:
+      character_text: ' Well, so am I! I have done nothing wrong, in fact,it would be more accurate to say that a wrong was done to ME.'
+      nodeID: wrongwasdonetome
+      answers:
+      - answer_text: What happened?
+        nextID: tiehimselfdown
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: tiehimselfdown
+    value:
+      character_text: ' Alas, my jealous lover burnt me alive.'
+      nodeID: tiehimselfdown
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: tiehimselfdown2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: tiehimselfdown2
+    value:
+      character_text: "I suppose she simply could not accept that a man as handsome as I couldn\u2019t tie himself down for long."
+      nodeID: tiehimselfdown2
+      answers:
+      - answer_text: Burnt you alive? How could a human do that?
+        nextID: giantfirebreathingsnake
+      - answer_text: "Honestly, I\u2019m not sure if I blame her..."
+        nextID: nosaint
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: giantfirebreathingsnake
+    value:
+      character_text: Oh, she was no human. Her jealousy became poisonous, and soon after I left her, she turned into a giant, fire-breathing snake!
+      nodeID: giantfirebreathingsnake
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: giantfirebreathingsnake2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: giantfirebreathingsnake2
+    value:
+      character_text: I tried to run from her for as long as I could, but she eventually tracked me down at Dojoji Temple, and in her jealousy and rage, burnt me alive.
+      nodeID: giantfirebreathingsnake2
+      answers:
+      - answer_text: ...An interesting story. Anything else?
+        nextID: monkending
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: nosaint
+    value:
+      character_text: ' Well, I admit that lying to her about my return---or lack thereof---was not the kindest thing to do.'
+      nodeID: nosaint
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: nosaint2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: nosaint2
+    value:
+      character_text: But she was no saint either---I mean, she literally turned into an oni.
+      nodeID: nosaint2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: nosaint3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: nosaint3
+    value:
+      character_text: Really, having a handsome face can sometimes be such a curse.
+      nodeID: nosaint3
+      answers:
+      - answer_text: ...An interesting story. Anything else?
+        nextID: monkending
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: monkending
+    value:
+      character_text: ' No! I may have run away from my lover, but she was WAY too possessive. It cramped my style.'
+      nodeID: monkending
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: monkending2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: monkending2
+    value:
+      character_text: Burning me alive was DEFINITELY an overreaction.
+      nodeID: monkending2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: monkending3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: monkending3
+    value:
+      character_text: "I\u2019m completely innocent!"
+      nodeID: monkending3
+      answers:
+      - answer_text: (I think this is all I'll get out of him.)
+        nextID: IntroductionText
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 567402658697319645, guid: f7864ccfbc2662d49b06f8c404746202, type: 3}
+      mouthSprite: {fileID: 0}
+  caseFile:
+    characterName: Bousan
+    characterAge: 23
+    karmicMerit: 50
+    reasons: A young handsome monk from Kumano who accidentally bewitched a young widow. When she begged him to stay, he lied to her, promising her he would return. When the young widow discovered he had actually run away, disaster ensued...

@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f395e524722d44617a6d4bfd8d66ee5c, type: 3}
+  m_Name: SnakeWoman
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
+  karmicMerit: 60
+  isTengu: 1
+  Destination: 0
+  introLines:
+  - character_text: "Jizo Bosastsu, I suspect you\u2019ve heard of me before..."
+    baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+    mouthSprite: {fileID: 0}
+  finalLines:
+  - character_text: I am an oni, after all, so I understand if you can send me nowhere but hell.
+    baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: ' Nevertheless, Compassionate Jizo Bosatsu, I implore you to have mercy on me. '
+    baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: ' I may have gone too far, but you must know that I was bitterly wronged. '
+    baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+    mouthSprite: {fileID: 0}
+  hellLines:
+  - character_text: ....Given the circumstances, I suppose this was the best decision you could make.
+    baseSprite: {fileID: 5294032576825716978, guid: eb1c098183d14424fa0fc73bb4675d61, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: ' I only hope you send that monk to Hell too, where he belongs.'
+    baseSprite: {fileID: 5294032576825716978, guid: eb1c098183d14424fa0fc73bb4675d61, type: 3}
+    mouthSprite: {fileID: 0}
+  humanLines:
+  - character_text: Thank you, Jizo Bosatsu. I recognize that this decision will have repercussions for you. Thank you for taking that burden upon yourself, and offering me a second chance.
+    baseSprite: {fileID: 5294032576825716978, guid: eb1c098183d14424fa0fc73bb4675d61, type: 3}
+    mouthSprite: {fileID: 0}
+  heavenLines:
+  - character_text: Thank you, Jizo Bosatsu. I recognize that this decision will have repercussions for you. Thank you for taking that burden upon yourself, and offering me a second chance.
+    baseSprite: {fileID: 5294032576825716978, guid: eb1c098183d14424fa0fc73bb4675d61, type: 3}
+    mouthSprite: {fileID: 0}
+  CharacterNodes:
+  - key: IntroductionText
+    value:
+      character_text: "Jizo Bosastsu, I suspect you\u2019ve heard of me before..."
+      nodeID: IntroductionText
+      answers:
+      - answer_text: I have?
+        nextID: formerlover
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: formerlover
+    value:
+      character_text: Yes, my lover----FORMER lover---has already been before you.
+      nodeID: formerlover
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: formerlover2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: formerlover2
+    value:
+      character_text: He is a monk who went to Kumano. He thinks of himself as handsome and humble, but I would argue he is neither of these things.
+      nodeID: formerlover2
+      answers:
+      - answer_text: 'I remember! The monk who thought much too highly of himself. '
+        nextID: cowardandliar
+      - answer_text: And then what happened?
+        nextID: younghandsomemonk
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: cowardandliar
+    value:
+      character_text: Yes! That man is nothing but a coward and a liar. He promised he would return for me after his pilgrimage, but he ran away to Dojoji Temple instead.
+      nodeID: cowardandliar
+      answers:
+      - answer_text: What did you do to this lover?
+        nextID: rageanddespair
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: younghandsomemonk
+    value:
+      character_text: "You still don\u2019t remember? Very well, I will tell you my story."
+      nodeID: younghandsomemonk
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: younghandsomemonk2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: younghandsomemonk2
+    value:
+      character_text: I---foolishly, I now realize---fell in love with a young, handsome monk. He promised me he loved me too, he only wanted to wait until he had returned from Kumano to be together.
+      nodeID: younghandsomemonk2
+      answers:
+      - answer_text: ...
+        nextID: tonoavail
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: tonoavail
+    value:
+      character_text: ' I believed him, and before I knew it, he was gone. I searched for him for days and days, to no avail.'
+      nodeID: tonoavail
+      answers:
+      - answer_text: What did you do to this lover?
+        nextID: rageanddespair
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rageanddespair
+    value:
+      character_text: When I discovered that he had abandoned me, my jealously became overpowering. They consumed me, and became an angry, fire-breathing snake.
+      nodeID: rageanddespair
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: rageanddespair2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rageanddespair2
+    value:
+      character_text: ' I chased down my lover, and I found him at Dojoji Temple. In my rage and despair, I turned him into ashes.'
+      nodeID: rageanddespair2
+      answers:
+      - answer_text: It sounds like he got what he deserved.
+        nextID: demonizeme
+      - answer_text: Did he really deserve such a violent end?
+        nextID: bothinthewrong
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: demonizeme
+    value:
+      character_text: "I\u2019m glad you agree with me. Nevertheless, a part of my will always be ashamed that I let my emotions control me, demonize me so. If I could do it over again, I would not have given him such a violent end."
+      nodeID: demonizeme
+      answers:
+      - answer_text: (It seems like I won't get any more information here.)
+        nextID: IntroductionText
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: bothinthewrong
+    value:
+      character_text: " I\u2019ve been asking myself that since I\u2019ve arrived here."
+      nodeID: bothinthewrong
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: bothinthewrong2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: bothinthewrong2
+    value:
+      character_text: 'Yes, he was obnoxious and cowardly, but he was still a monk. '
+      nodeID: bothinthewrong2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: bothinthewrong3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: bothinthewrong3
+    value:
+      character_text: My actions, although I do not regret them, haunt me. Perhaps we were both in the wrong.
+      nodeID: bothinthewrong3
+      answers:
+      - answer_text: (It seems I won't get any more information here.)
+        nextID: IntroductionText
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}
+      mouthSprite: {fileID: 0}
+  caseFile:
+    characterName: Hebijo
+    characterAge: 30
+    karmicMerit: 13
+    reasons: A young widow who fell in love with a monk, she turned into an angry, fire-breathing snake oni upon discovering that he had abandoned her. What this an overreaction, or did her lover deserve his painful fate?
