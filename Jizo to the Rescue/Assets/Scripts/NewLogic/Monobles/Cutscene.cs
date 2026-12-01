@@ -51,6 +51,7 @@ public class Cutscene : MonoBehaviour
         CutsceneLine line = lines[index];
         textBox.text = line.character_text;
         baseImage.sprite = line.baseSprite;
+        baseImage.preserveAspect = true;
         mouthImage.sprite = line.mouthSprite;
     }
  

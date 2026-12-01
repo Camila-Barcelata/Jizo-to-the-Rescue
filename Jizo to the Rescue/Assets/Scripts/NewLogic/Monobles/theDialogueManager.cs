@@ -75,6 +75,7 @@ public class DialogueManager : MonoBehaviour
         textBox.text = node.character_text;
         //the character sprites as list implementation
         baseImage.sprite = node.baseSprite;
+        baseImage.preserveAspect = true;
         mouthImage.sprite = node.mouthSprite;
  
         // show a button if the answer is actually there
