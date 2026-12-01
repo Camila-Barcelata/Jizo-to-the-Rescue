@@ -4,11 +4,19 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine.UI;
 
-    
+[System.Serializable]
+public class CutsceneLineDayOver
+{
+    public string personTalking;
+    public string character_text;
+    public Sprite baseSprite;
+    public Sprite mouthSprite;
+}
 // Plays a list of lines, one click at a time. It doesn't know what the lines are for.
 public class CutsceneDayOver : MonoBehaviour
 {
     [SerializeField] TMP_Text textBox;
+    [SerializeField] TMP_Text nameTag; //aka who's talking
     [SerializeField] SpriteRenderer baseSpriteRenderer;
     [SerializeField] SpriteRenderer mouthSpriteRenderer;
     [SerializeField] Button continueButton; // click to go to the next line
@@ -17,7 +25,7 @@ public class CutsceneDayOver : MonoBehaviour
     [SerializeField] EnmaDialogueObject currEnmaDialogueObject; //scriptable objs that represent enma's
     // dialogue and gets passed in on a day by day basis from game manager
 
-    List<CutsceneLine> lines;
+    List<CutsceneLineDayOver> lines;
     int index;
     bool gotToFinalLine;
 
@@ -40,7 +48,7 @@ public class CutsceneDayOver : MonoBehaviour
         } 
     }
 
-    void Play(List<CutsceneLine> newLines)
+    void Play(List<CutsceneLineDayOver> newLines)
     {
         lines = newLines;
         index = 0;
@@ -58,8 +66,9 @@ public class CutsceneDayOver : MonoBehaviour
 
     void ShowLine()
     {
-        CutsceneLine line = lines[index];
+        CutsceneLineDayOver line = lines[index];
         textBox.text = line.character_text;
+        nameTag.text = line.personTalking;
         baseSpriteRenderer.sprite = line.baseSprite;
         mouthSpriteRenderer.sprite = line.mouthSprite;
     }
@@ -86,7 +95,7 @@ public class CutsceneDayOver : MonoBehaviour
         ShowLine();
     }
 
-    List<CutsceneLine> GetNextCutsceneLines()
+    List<CutsceneLineDayOver> GetNextCutsceneLines()
     {
         if(lines == currEnmaDialogueObject.introLines)
         {

@@ -13,133 +13,192 @@ MonoBehaviour:
   m_Name: Day2EnmaDialogue
   m_EditorClassIdentifier: Assembly-CSharp::EnmaDialogueObject
   introLines:
-  - character_text: "That\u2019s Day 2 done with!"
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: "That\u2019s Day 2 done with!"
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: Good work today.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: Good work today.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "Let\u2019s go over the souls again, just to make sure we\u2019re on the same page."
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: "Let\u2019s go over the souls again, just to make sure we\u2019re on the same page."
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
-  - character_text: "That\u2019s all the interviewees for today. "
+  - personTalking: Enma
+    character_text: "That\u2019s all the interviewees for today. "
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: ...
+  - personTalking: Enma
+    character_text: ...
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "Sorry. It\u2019s been a long day."
+  - personTalking: Enma
+    character_text: "Sorry. It\u2019s been a long day."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: 'I had to judge a child earlier. '
+  - personTalking: Enma
+    character_text: 'I had to judge a child earlier. '
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: She was a sweet girl. Took care of her younger brother, worked tirelessly for her household...
+  - personTalking: Enma
+    character_text: She was a sweet girl. Took care of her younger brother, worked tirelessly for her household...
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: And killed the person who tried to assault her a few years back.
+  - personTalking: Enma
+    character_text: And killed the person who tried to assault her a few years back.
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "But that\u2019s enough, in the eyes of the Buddha."
+  - personTalking: Enma
+    character_text: "But that\u2019s enough, in the eyes of the Buddha."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "That\u2019s enough to send that little girl to hell."
+  - personTalking: Enma
+    character_text: "That\u2019s enough to send that little girl to hell."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: So I did.
+  - personTalking: Enma
+    character_text: So I did.
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: ...
+  - personTalking: Enma
+    character_text: ...
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: 'Anyway... '
+  - personTalking: Enma
+    character_text: 'Anyway... '
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "I shouldn\u2019t be feeling these things at this point."
+  - personTalking: Enma
+    character_text: "I shouldn\u2019t be feeling these things at this point."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "I\u2019ve been the King of Hell for how long? How many kalpa? "
+  - personTalking: Enma
+    character_text: "I\u2019ve been the King of Hell for how long? How many kalpa? "
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: ...
+  - personTalking: Enma
+    character_text: ...
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: See you tomorrow.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Jizo
+    character_text: I'm sorry, Enma.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - personTalking: Enma
+    character_text: Me too, Jizo.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - personTalking: Enma
+    character_text: See you tomorrow.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   person1BadLines:
-  - character_text: I suppose that was a fair judgment by some standards.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: I suppose that was a fair judgment by some standards.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: ' He did kill quite a few Ox in worship of that cult. '
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: ' He did kill quite a few Ox in worship of that cult. '
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: ' I guess one could make a point he redeemed himself through his conversion to Buddhism, but...'
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: ' I guess one could make a point he redeemed himself through his conversion to Buddhism, but...'
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - personTalking: Jizo
+    character_text: "I don\u2019t forgive animal killers, Emmy..."
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   person1GoodLines:
-  - character_text: I think you made the right choice sending the Ox Killer there.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: I think you made the right choice sending the Ox Killer there.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: Even though all of these people were sent to Hell for one reason or another, some of the reasons for damnation are more... outdated than others.
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: Even though all of these people were sent to Hell for one reason or another, some of the reasons for damnation are more... outdated than others.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: For example, there was once a time where I was required to send every single woman to hell!
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: For example, there was once a time where I was required to send every single woman to hell!
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "Glad we\u2019re past those days..."
-    baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
+  - personTalking: Enma
+    character_text: "Glad we\u2019re past those days..."
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - personTalking: Jizo
+    character_text: Me too!
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   person2BadLines:
-  - character_text: "Good call with the monk\u2019s mom, Jizo."
+  - personTalking: 
+    character_text: "Good call with the monk\u2019s mom, Jizo."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "Genuinely---I\u2019m proud of you for standing up to him! Who did he think he was, anyway?"
+  - personTalking: 
+    character_text: "Genuinely---I\u2019m proud of you for standing up to him! Who did he think he was, anyway?"
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "If he tries anything... I\u2019ll be there for you."
+  - personTalking: 
+    character_text: "If he tries anything... I\u2019ll be there for you."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
   person2GoodLines:
-  - character_text: And as for the ghoul... oh.
+  - personTalking: 
+    character_text: And as for the ghoul... oh.
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: You... released her from hell?
+  - personTalking: 
+    character_text: You... released her from hell?
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: She had no hesitation telling you she was a oni...
+  - personTalking: 
+    character_text: She had no hesitation telling you she was a oni...
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "Sorry, I\u2019m just a little shocked. This job isn\u2019t one to be taken lightly, Jizo."
+  - personTalking: 
+    character_text: "Sorry, I\u2019m just a little shocked. This job isn\u2019t one to be taken lightly, Jizo."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "You can\u2019t let your emotions take the reigns when you\u2019re sitting in that chair."
+  - personTalking: 
+    character_text: "You can\u2019t let your emotions take the reigns when you\u2019re sitting in that chair."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
   person3BadLines:
-  - character_text: Ah, I assume you noticed the familiar face that approached you today?
+  - personTalking: 
+    character_text: Ah, I assume you noticed the familiar face that approached you today?
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "The people you\u2019ve already judged might return to you after living their next life in the realm you sent them to."
+  - personTalking: 
+    character_text: "The people you\u2019ve already judged might return to you after living their next life in the realm you sent them to."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "That being said, they\u2019ll have different experiences and memories, and it\u2019s unlikely they\u2019ll remember you."
+  - personTalking: 
+    character_text: "That being said, they\u2019ll have different experiences and memories, and it\u2019s unlikely they\u2019ll remember you."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "Just make sure you\u2019re treating them with the same kindness and respect everyone deserves."
+  - personTalking: 
+    character_text: "Just make sure you\u2019re treating them with the same kindness and respect everyone deserves."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
   person3GoodLines:
-  - character_text: Ah, I assume you noticed the familiar face that approached you today?
+  - personTalking: 
+    character_text: Ah, I assume you noticed the familiar face that approached you today?
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "The people you\u2019ve already judged might return to you after living their next life in the realm you sent them to."
+  - personTalking: 
+    character_text: "The people you\u2019ve already judged might return to you after living their next life in the realm you sent them to."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "That being said, they\u2019ll have different experiences and memories, and it\u2019s unlikely they\u2019ll remember you."
+  - personTalking: 
+    character_text: "That being said, they\u2019ll have different experiences and memories, and it\u2019s unlikely they\u2019ll remember you."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "Just make sure you\u2019re treating them with the same kindness and respect everyone deserves."
+  - personTalking: 
+    character_text: "Just make sure you\u2019re treating them with the same kindness and respect everyone deserves."
     baseSprite: {fileID: -6224334638340052128, guid: 41a3e782a4efd4fd5a1712a5a30ed9bd, type: 3}
     mouthSprite: {fileID: 0}
+  dayTutorialSet:
+    segments: []

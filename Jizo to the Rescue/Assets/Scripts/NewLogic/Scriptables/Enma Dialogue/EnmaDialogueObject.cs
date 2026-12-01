@@ -7,15 +7,15 @@ using UnityEngine.UI;
 public class EnmaDialogueObject : ScriptableObject
 {
     [Header("Day Over Cutscene lines")]
-    public List<CutsceneLine> introLines = new(); //always plays at the beginning (e.g. a greeting)
-    public List<CutsceneLine> finalLines = new(); //always plays at the end (e.g. "Good luck!")
+    public List<CutsceneLineDayOver> introLines = new(); //always plays at the beginning (e.g. a greeting)
+    public List<CutsceneLineDayOver> finalLines = new(); //always plays at the end (e.g. "Good luck!")
  
-    public List<CutsceneLine> person1BadLines = new(); //hell
-    public List<CutsceneLine> person1GoodLines = new(); //human/heaven
-    public List<CutsceneLine> person2BadLines = new(); 
-    public List<CutsceneLine> person2GoodLines = new(); 
-    public List<CutsceneLine> person3BadLines = new(); 
-    public List<CutsceneLine> person3GoodLines = new();
+    public List<CutsceneLineDayOver> person1BadLines = new(); //hell
+    public List<CutsceneLineDayOver> person1GoodLines = new(); //human/heaven
+    public List<CutsceneLineDayOver> person2BadLines = new(); 
+    public List<CutsceneLineDayOver> person2GoodLines = new(); 
+    public List<CutsceneLineDayOver> person3BadLines = new(); 
+    public List<CutsceneLineDayOver> person3GoodLines = new();
 
     public TutorialSet dayTutorialSet = new();
 
