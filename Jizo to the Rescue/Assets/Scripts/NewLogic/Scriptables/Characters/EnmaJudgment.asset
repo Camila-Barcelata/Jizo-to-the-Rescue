@@ -15,12 +15,858 @@ MonoBehaviour:
   karmicMerit: 0
   isTengu: 0
   Destination: 0
-  introLines: []
+  introLines:
+  - character_text: ...
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: I guess this is it.
+    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    mouthSprite: {fileID: 0}
   finalLines: []
   hellLines: []
   humanLines: []
   heavenLines: []
-  CharacterNodes: []
+  CharacterNodes:
+  - key: IntroductionText
+    value:
+      character_text: Let's talk.
+      nodeID: IntroductionText
+      answers:
+      - answer_text: How could you do this?
+        nextID: standup
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: standup
+    value:
+      character_text: You mean stand up for myself?
+      nodeID: standup
+      answers:
+      - answer_text: 'I mean lie to me like this. '
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: greatergood
+    value:
+      character_text: Jizo, sometimes things need to be done for the greater good
+      nodeID: greatergood
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: greatergood2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: greatergood2
+    value:
+      character_text: "If I could think of any solution that didn\u2019t involve deceiving you like this, don\u2019t you think I would have done that?"
+      nodeID: greatergood2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: greatergood3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: greatergood3
+    value:
+      character_text: "I don\u2019t take pleasure in lying, Jizo, especially not to you."
+      nodeID: greatergood3
+      answers:
+      - answer_text: "How did you think I\u2019d respond to this, Enma?"
+        nextID: ididntcare
+      - answer_text: Why me?
+        nextID: iknowyou
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: ididntcare
+    value:
+      character_text: Truthfully...
+      nodeID: ididntcare
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: ididntcare2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: ididntcare2
+    value:
+      character_text: "I didn\u2019t care."
+      nodeID: ididntcare2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: ididntcare3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: ididntcare3
+    value:
+      character_text: "I didn\u2019t expect to have to rely on you for this whole... plan... to work, but..."
+      nodeID: ididntcare3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: ididntcare4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: ididntcare4
+    value:
+      character_text: "We\u2019re here now, aren\u2019t we?"
+      nodeID: ididntcare4
+      answers:
+      - answer_text: "Don\u2019t lie to me by saying you wouldn\u2019t care."
+        nextID: rest
+      - answer_text: "You\u2019re a coward, you know that?"
+        nextID: taxing
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iknowyou
+    value:
+      character_text: 'Because I know you, Jizo. '
+      nodeID: iknowyou
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: iknowyou2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iknowyou2
+    value:
+      character_text: "You\u2019re a kind person."
+      nodeID: iknowyou2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: iknowyou3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iknowyou3
+    value:
+      character_text: Naive, maybe, but... kind. The Buddha wants that in who he assigns to be the Judge.
+      nodeID: iknowyou3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: iknowyou4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iknowyou4
+    value:
+      character_text: In fact, I was a lot like you when I started.
+      nodeID: iknowyou4
+      answers:
+      - answer_text: "So you just wanted to sentence me to the exact same monotony you\u2019re trying to escape?"
+        nextID: youenjoyedthis
+      - answer_text: Like how?
+        nextID: iwasnaive
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rest
+    value:
+      character_text: ...
+      nodeID: rest
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: rest2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rest2
+    value:
+      character_text: Jizo...
+      nodeID: rest2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: rest3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rest3
+    value:
+      character_text: "I\u2019ve been doing this for so long."
+      nodeID: rest3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: rest4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rest4
+    value:
+      character_text: "I didn\u2019t want this to happen. I didn\u2019t want to hurt you."
+      nodeID: rest4
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: rest5
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: rest5
+    value:
+      character_text: I just wanted to rest.
+      nodeID: rest5
+      answers:
+      - answer_text: (...Go back.)
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: taxing
+    value:
+      character_text: I... I know...
+      nodeID: taxing
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: taxing2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: taxing2
+    value:
+      character_text: "But you don\u2019t-you CAN\u2019T understand how taxing this job has become to me."
+      nodeID: taxing2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: taxing3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: taxing3
+    value:
+      character_text: "I mean... you\u2019ve been here for 3 days."
+      nodeID: taxing3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: taxing4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: taxing4
+    value:
+      character_text: Imagine being here for 5000 years.
+      nodeID: taxing4
+      answers:
+      - answer_text: "I didn\u2019t know you\u2019ve been here for that long."
+        nextID: muchlonger
+      - answer_text: "Yes, but... it\u2019s your job."
+        nextID: imtired
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: youenjoyedthis
+    value:
+      character_text: "Don\u2019t tell me you didn\u2019t enjoy this."
+      nodeID: youenjoyedthis
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: youenjoyedthis2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: youenjoyedthis2
+    value:
+      character_text: "It\u2019s hard, but... it\u2019s fun. Getting to know people..."
+      nodeID: youenjoyedthis2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: youenjoyedthis3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: youenjoyedthis3
+    value:
+      character_text: 'Seeing them change across lifetimes... '
+      nodeID: youenjoyedthis3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: youenjoyedthis4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: youenjoyedthis4
+    value:
+      character_text: "It\u2019s not like I\u2019m sentencing you to damnation. I saw how much you enjoyed this."
+      nodeID: youenjoyedthis4
+      answers:
+      - answer_text: "But wouldn\u2019t I just get bored of it like you?"
+        nextID: maybe
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iwasnaive
+    value:
+      character_text: Well...
+      nodeID: iwasnaive
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: iwasnaive2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iwasnaive2
+    value:
+      character_text: I was naive, too.
+      nodeID: iwasnaive2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: iwasnaive3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iwasnaive3
+    value:
+      character_text: Took me probably a million souls to stop falling for the crocodile tears and phony guilt.
+      nodeID: iwasnaive3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: iwasnaive4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iwasnaive4
+    value:
+      character_text: I got good at seeing past their words; into them.
+      nodeID: iwasnaive4
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: iwasnaive5
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: iwasnaive5
+    value:
+      character_text: "I think it\u2019s what made me so scrupulous to begin with."
+      nodeID: iwasnaive5
+      answers:
+      - answer_text: 'That sounds like you lost faith in the goodness of humanity. '
+        nextID: liars
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: muchlonger
+    value:
+      character_text: "And I\u2019ll be here for who knows how much longer if you don\u2019t... "
+      nodeID: muchlonger
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: muchlonger2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: muchlonger2
+    value:
+      character_text: Nevermind.
+      nodeID: muchlonger2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: muchlonger3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: muchlonger3
+    value:
+      character_text: "I don\u2019t like to think about that idea"
+      nodeID: muchlonger3
+      answers:
+      - answer_text: (...Go back.)
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: imtired
+    value:
+      character_text: I know.
+      nodeID: imtired
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: imtired2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: imtired2
+    value:
+      character_text: And for a long time, I enjoyed it.
+      nodeID: imtired2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: imtired3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: imtired3
+    value:
+      character_text: "I mean, I wouldn\u2019t have been here all this time if I didn\u2019t to some degree."
+      nodeID: imtired3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: imtired4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: imtired4
+    value:
+      character_text: "But that doesn\u2019t mean I can\u2019t get tired of it."
+      nodeID: imtired4
+      answers:
+      - answer_text: (...Go back.)
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: maybe
+    value:
+      character_text: Maybe.
+      nodeID: maybe
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: maybe2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: maybe2
+    value:
+      character_text: "But if that\u2019d keep the cycle of Samsara going for another few thousand years, then what\u2019s the harm?"
+      nodeID: maybe2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: maybe3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: maybe3
+    value:
+      character_text: "Maybe you\u2019d find someone to replace you, too."
+      nodeID: maybe3
+      answers:
+      - answer_text: "I wouldn\u2019t lie to them like you did to me."
+        nextID: restlessness
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: liars
+    value:
+      character_text: I mean...
+      nodeID: liars
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: liars2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: liars2
+    value:
+      character_text: "How couldn\u2019t I?"
+      nodeID: liars2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: liars3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: liars3
+    value:
+      character_text: "For every one faithful Buddhist, there\u2019s a thousand more liars. Cheats. Gluttons."
+      nodeID: liars3
+      answers:
+      - answer_text: "Aren\u2019t you a liar?"
+        nextID: difference
+      - answer_text: "But that doesn\u2019t negate the one person\u2019s good deeds."
+        nextID: guide
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: restlessness
+    value:
+      character_text: You can believe that.
+      nodeID: restlessness
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: restlessness2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: restlessness2
+    value:
+      character_text: But restlessness breeds unease, which breeds resentment.
+      nodeID: restlessness2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: restlessness3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: restlessness3
+    value:
+      character_text: You can view me as a bad person, but...
+      nodeID: restlessness3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: restlessness4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: restlessness4
+    value:
+      character_text: I was just doing what had to be done.
+      nodeID: restlessness4
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: restlessness5
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: restlessness5
+    value:
+      character_text: ...
+      nodeID: restlessness5
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: restlessness6
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: restlessness6
+    value:
+      character_text: "I couldn\u2019t stay here any damn longer, Jizo."
+      nodeID: restlessness6
+      answers:
+      - answer_text: (...Go back.)
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: difference
+    value:
+      character_text: ...
+      nodeID: difference
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: difference2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: difference2
+    value:
+      character_text: "There\u2019s... there\u2019s a difference."
+      nodeID: difference2
+      answers:
+      - answer_text: (Go back.)
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: guide
+    value:
+      character_text: "And that doesn\u2019t mean I didn\u2019t send that one person to the Pure Land."
+      nodeID: guide
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: guide2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: guide2
+    value:
+      character_text: "It just means that... if it\u2019s taking humanity this long to learn its lesson..."
+      nodeID: guide2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: guide3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: guide3
+    value:
+      character_text: Is it even worth trying to guide it?
+      nodeID: guide3
+      answers:
+      - answer_text: It is. It ALWAYS is.
+        nextID: faith
+      - answer_text: "Why wouldn\u2019t you?"
+        nextID: thegirl
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: faith
+    value:
+      character_text: ...
+      nodeID: faith
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: faith2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: faith2
+    value:
+      character_text: "That\u2019s why I wanted you here."
+      nodeID: faith2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: faith3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: faith3
+    value:
+      character_text: You have that faith-- that damn unyielding faith--in the goodness of humanity.
+      nodeID: faith3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: faith4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: faith4
+    value:
+      character_text: "I think, maybe, you need that to stay sane when you\u2019re stationed at this post. "
+      nodeID: faith4
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: faith5
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: faith5
+    value:
+      character_text: I certainly lost it a long time ago.
+      nodeID: faith5
+      answers:
+      - answer_text: (...Go back.)
+        nextID: greatergood
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: thegirl
+    value:
+      character_text: "Because it\u2019s tiring, Jizo."
+      nodeID: thegirl
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: thegirl2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: thegirl2
+    value:
+      character_text: I told you the other day about that girl. The one I sent to Hell for punishment?
+      nodeID: thegirl2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: thegirl3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: thegirl3
+    value:
+      character_text: How am I supposed to just move on after something like that?
+      nodeID: thegirl3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: thegirl4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: thegirl4
+    value:
+      character_text: 'I mean... I can hear her screams right now. '
+      nodeID: thegirl4
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: thegirl5
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: thegirl5
+    value:
+      character_text: "It\u2019s torture. I want out."
+      nodeID: thegirl5
+      answers:
+      - answer_text: "Haven\u2019t you considered that your code needs adjustment?"
+        nextID: mycode
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: mycode
+    value:
+      character_text: MY code?
+      nodeID: mycode
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: mycode2
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: mycode2
+    value:
+      character_text: "I don\u2019t have a code."
+      nodeID: mycode2
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: mycode3
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: mycode3
+    value:
+      character_text: "I follow the Buddha\u2019s code. "
+      nodeID: mycode3
+      answers:
+      - answer_text: '[Keep listening]'
+        nextID: mycode4
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
+  - key: mycode4
+    value:
+      character_text: "And it\u2019d be impossible to suggest that the Buddha\u2019s code is flawed."
+      nodeID: mycode4
+      answers:
+      - answer_text: ...
+        nextID: understand
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+      mouthSprite: {fileID: 0}
   caseFile:
     characterName: 
     characterAge: 
