@@ -151,8 +151,11 @@ public class DialogueManager : MonoBehaviour
 
     void CheckForEndingDialogue(Node node)
     {
+
+        Debug.Log("SINNNENRNRNENRNERNENR is checking for ending dialogue");
         if (node.CountsTowardsEnding && !visited.Contains(node))
         {
+            Debug.Log("adding node SINNER");
             visited.Add(node);
         }
  
@@ -167,7 +170,6 @@ public class DialogueManager : MonoBehaviour
             return;
         }
     }
-
     void MarkNodesGrey(Node currentNode)
     {
         //algorithm only triggers when currentNode is a last node

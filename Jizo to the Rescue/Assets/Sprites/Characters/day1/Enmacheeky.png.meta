@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1828167aa4a104b8681550749a834a11
+guid: 233fcc00659f2436d9b0f97d391c4b0b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1898861462179830343
-    second: Tschibase_0
+      213: -3340654519844567303
+    second: Enmacheeky_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Tschibase_0
+      name: Enmacheeky_0
       rect:
         serializedVersion: 2
-        x: 129
+        x: 128
         y: 0
-        width: 1356
-        height: 2695
+        width: 1751
+        height: 2682
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9b5a71d8f83e5a5e0800000000000000
-      internalID: -1898861462179830343
+      spriteID: 9f68c5be96c93a1d0800000000000000
+      internalID: -3340654519844567303
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Tschibase_0: -1898861462179830343
+      Enmacheeky_0: -3340654519844567303
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

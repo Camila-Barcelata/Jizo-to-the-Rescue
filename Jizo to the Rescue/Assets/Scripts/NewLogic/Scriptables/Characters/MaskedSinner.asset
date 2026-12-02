@@ -17,7 +17,7 @@ MonoBehaviour:
   Destination: 0
   introLines:
   - character_text: This is your first fallen soul to judge, Bodhisattva Jizo.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: It will be up to you to decide where he will spend his next lifetime. Of course, after that, he'll return to the Human Realm.
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
@@ -26,16 +26,16 @@ MonoBehaviour:
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: It is of utmost importance you learn as much as you can from every fallen soul that approaches you. Some may not tell you all of the information you want without you asking for it.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -7476141164653544884, guid: 9aaae86239ef248758fc56b3ddee8c2e, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Additionally, you may encounter malevolent Tengu masquerading as deceased humans.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: When you suspect a soul of being a Tengu, do not, for ANY REASON, let them into the Human Realm. They will try to deceive, bribe, or threaten you. Do not let them in.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: ...good luck.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 8348493490427691711, guid: 81b8c1692c9ab477595f1d2b3b9c3a97, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Well, well, well
     baseSprite: {fileID: 21300000, guid: 850ebded15e254e08a97ea3abdda8092, type: 3}
@@ -102,7 +102,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 850ebded15e254e08a97ea3abdda8092, type: 3}
+      baseSprite: {fileID: 21300000, guid: faa186dbddcdd4599bf77139ad90ff34, type: 3}
       mouthSprite: {fileID: 0}
   - key: whatsinside
     value:

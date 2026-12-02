@@ -17,16 +17,19 @@ MonoBehaviour:
   Destination: 0
   introLines:
   - character_text: "Yoo-hoo Jizo! It\u2019s nice so to see you. "
-    baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+    baseSprite: {fileID: 6972631955050982647, guid: 9399106c3108f49bdb7562966b15561e, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: And might I add, that cloak makes you look quite dashing...
-    baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+    baseSprite: {fileID: 1630584562844787053, guid: ab6d1c9c062604baf950941df2be7ff2, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
   - character_text: "Anyway, can\u2019t you get this whole judging thing over with? Then you and I can have some fun... "
-    baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+    baseSprite: {fileID: 6972631955050982647, guid: 9399106c3108f49bdb7562966b15561e, type: 3}
     mouthSprite: {fileID: 0}
   hellLines:
+  - character_text: HA!
+    baseSprite: {fileID: 1002896361225194050, guid: 9a8121f36f54c4cceaafb6b8cc331253, type: 3}
+    mouthSprite: {fileID: 0}
   - character_text: "You\u2019re no better than Raiko, the samurai who killed me. All just men who think they can do whatever they please."
     baseSprite: {fileID: 5943638652138494309, guid: dd4a867df822a49b1a2357d53add7122, type: 3}
     mouthSprite: {fileID: 0}
@@ -35,10 +38,10 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   humanLines:
   - character_text: "Ha! You\u2019re not the first to be bewitched by my good looks."
-    baseSprite: {fileID: -5909107285007214792, guid: d0fb6dc7faf2b5b46afb05140fcd7301, type: 3}
+    baseSprite: {fileID: 8024135660997084242, guid: 3736d154e995d47c686ddea0ebf0c331, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: "You truly think I\u2019m some innocent girl from Kitayama? If only the samurai who killed me had been as foolish as you."
-    baseSprite: {fileID: -5909107285007214792, guid: d0fb6dc7faf2b5b46afb05140fcd7301, type: 3}
+    baseSprite: {fileID: 8024135660997084242, guid: 3736d154e995d47c686ddea0ebf0c331, type: 3}
     mouthSprite: {fileID: 0}
   - character_text: Thanks to you, me and my spider children will continue to seduce and eat men for hundreds of years to come.
     baseSprite: {fileID: -5909107285007214792, guid: d0fb6dc7faf2b5b46afb05140fcd7301, type: 3}
@@ -60,7 +63,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 6972631955050982647, guid: 9399106c3108f49bdb7562966b15561e, type: 3}
       mouthSprite: {fileID: 0}
   - key: luscioushair
     value:
@@ -74,7 +77,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 0
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 7795774233101114775, guid: 427e18f353f674bafa53b327bee398f7, type: 3}
       mouthSprite: {fileID: 0}
   - key: plentyoffun
     value:
@@ -86,7 +89,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 1630584562844787053, guid: ab6d1c9c062604baf950941df2be7ff2, type: 3}
       mouthSprite: {fileID: 0}
   - key: openeddoor
     value:
@@ -98,7 +101,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 7795774233101114775, guid: 427e18f353f674bafa53b327bee398f7, type: 3}
       mouthSprite: {fileID: 0}
   - key: openeddoor2
     value:
@@ -110,7 +113,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 1630584562844787053, guid: ab6d1c9c062604baf950941df2be7ff2, type: 3}
       mouthSprite: {fileID: 0}
   - key: nevermind
     value:
@@ -122,7 +125,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 7795774233101114775, guid: 427e18f353f674bafa53b327bee398f7, type: 3}
       mouthSprite: {fileID: 0}
   - key: suspicioussilence
     value:
@@ -134,7 +137,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: -4859627798351458288, guid: 36f65601aeb024bcdb32a496c065b7ef, type: 3}
       mouthSprite: {fileID: 0}
   - key: perfectbuddhist
     value:
@@ -146,7 +149,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -2474417972984949901, guid: a6dbc05a84e3f2a468719706e9d3a9e9, type: 3}
+      baseSprite: {fileID: 7795774233101114775, guid: 427e18f353f674bafa53b327bee398f7, type: 3}
       mouthSprite: {fileID: 0}
   - key: perfectbuddhist2
     value:
@@ -158,7 +161,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 1630584562844787053, guid: ab6d1c9c062604baf950941df2be7ff2, type: 3}
       mouthSprite: {fileID: 0}
   - key: perfectbuddhist3
     value:
@@ -172,7 +175,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 1630584562844787053, guid: ab6d1c9c062604baf950941df2be7ff2, type: 3}
       mouthSprite: {fileID: 0}
   - key: beautifulisasin
     value:
@@ -184,7 +187,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 1630584562844787053, guid: ab6d1c9c062604baf950941df2be7ff2, type: 3}
       mouthSprite: {fileID: 0}
   - key: worthyourwhile
     value:
@@ -196,7 +199,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 0
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 7795774233101114775, guid: 427e18f353f674bafa53b327bee398f7, type: 3}
       mouthSprite: {fileID: 0}
   - key: worthyourwhile2
     value:
@@ -208,7 +211,7 @@ MonoBehaviour:
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
-      baseSprite: {fileID: -1266020731172857833, guid: 4b9b13008171d475bbf242aee0d5232c, type: 3}
+      baseSprite: {fileID: 7795774233101114775, guid: 427e18f353f674bafa53b327bee398f7, type: 3}
       mouthSprite: {fileID: 0}
   caseFile:
     characterName: Tsuchigumo

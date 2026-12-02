@@ -15,15 +15,15 @@ MonoBehaviour:
   introLines:
   - personTalking: Enma
     character_text: "That\u2019s Day 2 done with!"
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: Good work today.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "Let\u2019s go over the souls again, just to make sure we\u2019re on the same page."
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -7476141164653544884, guid: 9aaae86239ef248758fc56b3ddee8c2e, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
   - personTalking: Enma
@@ -32,31 +32,31 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: ...
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -7476141164653544884, guid: 9aaae86239ef248758fc56b3ddee8c2e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "Sorry. It\u2019s been a long day."
-    baseSprite: {fileID: 920920076647761709, guid: f6e8efc017aad429c82b618004d98a64, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: 'I had to judge a child earlier. '
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: She was a sweet girl. Took care of her younger brother, worked tirelessly for her household...
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: And killed the person who tried to assault her a few years back.
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "But that\u2019s enough, in the eyes of the Buddha."
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
-    character_text: "That\u2019s enough to send that little girl to hell."
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    character_text: To send that little girl to hell.
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: So I did.
@@ -68,7 +68,7 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: 'Anyway... '
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -7476141164653544884, guid: 9aaae86239ef248758fc56b3ddee8c2e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "I shouldn\u2019t be feeling these things at this point."
@@ -76,23 +76,23 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "I\u2019ve been the King of Hell for how long? How many kalpa? "
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -3340654519844567303, guid: 233fcc00659f2436d9b0f97d391c4b0b, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: ...
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: 920920076647761709, guid: f6e8efc017aad429c82b618004d98a64, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Jizo
     character_text: I'm sorry, Enma.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 920920076647761709, guid: f6e8efc017aad429c82b618004d98a64, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: Me too, Jizo.
-    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: See you tomorrow.
-    baseSprite: {fileID: 920920076647761709, guid: f6e8efc017aad429c82b618004d98a64, type: 3}
+    baseSprite: {fileID: -7476141164653544884, guid: 9aaae86239ef248758fc56b3ddee8c2e, type: 3}
     mouthSprite: {fileID: 0}
   person1BadLines:
   - personTalking: Enma
@@ -109,12 +109,12 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   - personTalking: Jizo
     character_text: "I don\u2019t forgive animal killers, Emmy..."
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -7476141164653544884, guid: 9aaae86239ef248758fc56b3ddee8c2e, type: 3}
     mouthSprite: {fileID: 0}
   person1GoodLines:
   - personTalking: Enma
     character_text: I think you made the right choice sending the Ox Killer there.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: Even though all of these people were sent to Hell for one reason or another, some of the reasons for damnation are more... outdated than others.
@@ -122,15 +122,15 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: For example, there was once a time where I was required to send every single woman to hell!
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "Glad we\u2019re past those days..."
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Jizo
     character_text: Me too!
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -3340654519844567303, guid: 233fcc00659f2436d9b0f97d391c4b0b, type: 3}
     mouthSprite: {fileID: 0}
   person2BadLines:
   - personTalking: Enma
@@ -139,7 +139,7 @@ MonoBehaviour:
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "Genuinely---I\u2019m proud of you for standing up to him! Who did he think he was, anyway?"
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -3340654519844567303, guid: 233fcc00659f2436d9b0f97d391c4b0b, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "If he tries anything... I\u2019ll be there for you."
@@ -152,32 +152,32 @@ MonoBehaviour:
   person2GoodLines:
   - personTalking: Enma
     character_text: And as for the ghoul... oh.
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -7476141164653544884, guid: 9aaae86239ef248758fc56b3ddee8c2e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: You... released her from hell?
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: She had no hesitation telling you she was a oni...
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "Sorry, I\u2019m just a little shocked. This job isn\u2019t one to be taken lightly, Jizo."
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "You can\u2019t let your emotions take the reigns when you\u2019re sitting in that chair."
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Jizo
     character_text: "I\u2019m sorry if my actions disappointed you, Enma."
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: 920920076647761709, guid: f6e8efc017aad429c82b618004d98a64, type: 3}
     mouthSprite: {fileID: 0}
   person3BadLines:
   - personTalking: Enma
     character_text: Ah, I assume you noticed the familiar face that approached you today?
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -3340654519844567303, guid: 233fcc00659f2436d9b0f97d391c4b0b, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "The people you\u2019ve already judged might return to you after living their next life in the realm you sent them to."
@@ -198,7 +198,7 @@ MonoBehaviour:
   person3GoodLines:
   - personTalking: Enma
     character_text: Ah, I assume you noticed the familiar face that approached you today?
-    baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
+    baseSprite: {fileID: -3340654519844567303, guid: 233fcc00659f2436d9b0f97d391c4b0b, type: 3}
     mouthSprite: {fileID: 0}
   - personTalking: Enma
     character_text: "The people you\u2019ve already judged might return to you after living their next life in the realm you sent them to."
