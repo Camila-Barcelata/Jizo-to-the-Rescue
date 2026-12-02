@@ -118,6 +118,12 @@ public class helpButton: MonoBehaviour
         helpButtonObject.SetActive(true); 
     }
 
+    public void EndTutorialExit()
+    {
+        tutorialPanel.gameObject.SetActive(false);
+        helpButtonObject.SetActive(true); 
+    }
+
 }
 
 [Serializable]

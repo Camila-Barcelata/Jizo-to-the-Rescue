@@ -210,6 +210,8 @@ public class theInterviewScontroller : MonoBehaviour
     //send in that choice
     void RealmButtonClicked(Realm choice)
     {
+        JudgementDisplay.gameObject.SetActive(false);
+        
         if (theGAMEMANAGER.Instance.CurrentState != GameState.Interview) 
             return;
  
