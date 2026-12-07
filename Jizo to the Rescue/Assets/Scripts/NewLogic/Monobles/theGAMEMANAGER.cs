@@ -191,6 +191,7 @@ public class theGAMEMANAGER : MonoBehaviour
             return;
         if (theDayCYCLE.dayCycleInstance.NextPerson())
             SetGameState(GameState.Interview);  //deicdes if its supposed to be another person
+            
         else
             SetGameState(GameState.StatReview); // day over
 

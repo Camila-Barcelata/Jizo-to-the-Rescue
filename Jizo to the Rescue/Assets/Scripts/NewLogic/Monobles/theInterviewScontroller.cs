@@ -210,7 +210,9 @@ public class theInterviewScontroller : MonoBehaviour
     //send in that choice
     void RealmButtonClicked(Realm choice)
     {
+
         JudgementDisplay.gameObject.SetActive(false);
+        judgementButton.gameObject.SetActive(false);
         
         if (theGAMEMANAGER.Instance.CurrentState != GameState.Interview) 
             return;
@@ -267,9 +269,9 @@ public class theInterviewScontroller : MonoBehaviour
         // }
         Realmimage.gameObject.SetActive(true);
         imageAnimation.StartAnimation(chosenRealm);
- 
+        
         nextButton.SetActive(true);
-        judgementButton.gameObject.SetActive(false);
+        
     }
  
 //  //show off our potential animations!!
@@ -297,6 +299,7 @@ public class theInterviewScontroller : MonoBehaviour
     {
         Realmimage.gameObject.SetActive(false);
         nextButton.SetActive(false);
+
         Debug.Log("next clicked");
         theGAMEMANAGER.Instance.AfterJudgment(); // next person, or the stat review
     }

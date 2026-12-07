@@ -27,10 +27,12 @@ public class Cutscene : MonoBehaviour
     {
         continueButton.onClick.AddListener(NextLine);
         continueButton.gameObject.SetActive(false);
+        
     }
  
     public void Play(List<CutsceneLine> newLines)
     {
+        baseImage.gameObject.SetActive(true);
         lines = newLines;
         index = 0;
  
@@ -62,7 +64,12 @@ public class Cutscene : MonoBehaviour
         if (index >= lines.Count)
         {
             continueButton.gameObject.SetActive(false);
-            interviewController.CutsceneFinished(); // controller decides what happens next
+            if(theGAMEMANAGER.Instance.CurrentState == GameState.Judgment){
+                baseImage.gameObject.SetActive(false);
+                interviewController.CutsceneFinished(); // controller decides what happens next
+            }
+            else
+                interviewController.CutsceneFinished();
             return;
         }
  

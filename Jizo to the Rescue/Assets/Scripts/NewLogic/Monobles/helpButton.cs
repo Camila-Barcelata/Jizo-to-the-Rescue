@@ -27,124 +27,136 @@ public class helpButton: MonoBehaviour
 
     int segmentIndex; 
     int lineIndex; 
-
+    // public void Update()
+    //     { 
+    //         if (theGAMEMANAGER.Instance.CurrentState == GameState.Judgment) 
+    //         {
+    //             Debug.Log("Exit has been reached"); 
+    //             tutorialPanel.gameObject.SetActive(false);
+    //             helpButtonObject.SetActive(true); 
+    //         }
+    //     }
 
     public void StartTutorial()
-{
-    int dayIndex = theGAMEMANAGER.Instance.day - 1;
-
-    //no tutorial day 3 and day 4 i imagine
-    if (dayIndex >= tutorialsByDay.Count ||
-    tutorialsByDay[dayIndex].segments == null ||
-    tutorialsByDay[dayIndex].segments.Count == 0)
     {
-    helpButtonObject.SetActive(false);
-    return;
-    }
-
-    segments = tutorialsByDay[dayIndex].segments;
-    segmentIndex = 0;
-    lineIndex = 0;
-    helpButtonObject.SetActive(false);
-    tutorialPanel.gameObject.SetActive(true);
-    ShowCurrent();
-}
-    void ShowCurrent()
-    {
-        TutorialSegment currSeg = segments[segmentIndex]; //da current tutorialsegment
-
-        tutorialPanel.anchoredPosition = currSeg.coords; //coords yay
-
-        // arrowTutorial.anchoredPosition = currSeg.arrowcoords;
-        // arrowTutorial.localRotation = Quaternion.Euler(0f, 0f, currSeg.arrowrotation);
-
-        textBox.text = currSeg.lines[lineIndex];
-
         
+        int dayIndex = theGAMEMANAGER.Instance.day - 1;
 
-
-        foreach (TutorialSegment s in segments)
+        //no tutorial day 3 and day 4 i imagine
+        if (dayIndex >= tutorialsByDay.Count ||
+        tutorialsByDay[dayIndex].segments == null ||
+        tutorialsByDay[dayIndex].segments.Count == 0)
         {
-            if (s.highlight == null)
-                continue;
-
-
-            if (s == currSeg)
-            {
-                s.highlight.gameObject.SetActive(true);
-            }
-            else
-            {
-                s.highlight.gameObject.SetActive(false);  //should disable all the other highlights
-            }
+        helpButtonObject.SetActive(false);
+        return;
         }
-    }
-
-    public void NextButtonClicked()
-    {
 
         
-        if (segmentIndex >= segments.Count){
-            Debug.Log("hit this, ignoring click");
-            return;
-        }
-        lineIndex++;
 
-        if (lineIndex >= segments[segmentIndex].lines.Count) 
+        segments = tutorialsByDay[dayIndex].segments;
+        segmentIndex = 0;
+        lineIndex = 0;
+        helpButtonObject.SetActive(false);
+        tutorialPanel.gameObject.SetActive(true);
+        ShowCurrent();
+        }
+        void ShowCurrent()
         {
             
-            segmentIndex++;
-            lineIndex = 0;
+            TutorialSegment currSeg = segments[segmentIndex]; //da current tutorialsegment
 
-            if (segmentIndex >= segments.Count)
+            tutorialPanel.anchoredPosition = currSeg.coords; //coords yay
+
+            // arrowTutorial.anchoredPosition = currSeg.arrowcoords;
+            // arrowTutorial.localRotation = Quaternion.Euler(0f, 0f, currSeg.arrowrotation);
+
+            textBox.text = currSeg.lines[lineIndex];
+
+            
+
+
+            foreach (TutorialSegment s in segments)
             {
-                EndTutorial();
-                return;
+                if (s.highlight == null)
+                    continue;
+
+
+                if (s == currSeg)
+                {
+                    s.highlight.gameObject.SetActive(true);
+                }
+                else
+                {
+                    s.highlight.gameObject.SetActive(false);  //should disable all the other highlights
+                }
             }
         }
 
-        ShowCurrent();
-    }
-
-    void EndTutorial()
-    {
-        foreach (TutorialSegment s in segments)
+        public void NextButtonClicked()
         {
-            if (s.highlight != null)
-                s.highlight.gameObject.SetActive(false);
+
+            
+            if (segmentIndex >= segments.Count){
+                Debug.Log("hit this, ignoring click");
+                return;
+            }
+            lineIndex++;
+
+            if (lineIndex >= segments[segmentIndex].lines.Count) 
+            {
+                
+                segmentIndex++;
+                lineIndex = 0;
+
+                if (segmentIndex >= segments.Count)
+                {
+                    EndTutorial();
+                    return;
+                }
+            }
+
+            ShowCurrent();
         }
-        tutorialPanel.gameObject.SetActive(false);
 
-        helpButtonObject.SetActive(true); 
+        void EndTutorial()
+        {
+            foreach (TutorialSegment s in segments)
+            {
+                if (s.highlight != null)
+                    s.highlight.gameObject.SetActive(false);
+            }
+            tutorialPanel.gameObject.SetActive(false);
+
+            helpButtonObject.SetActive(true); 
+        }
+
+        public void EndTutorialExit()
+        {
+            tutorialPanel.gameObject.SetActive(false);
+            helpButtonObject.SetActive(true); 
+        }
+
     }
 
-    public void EndTutorialExit()
+    [Serializable]
+
+    public class TutorialSegment
     {
-        tutorialPanel.gameObject.SetActive(false);
-        helpButtonObject.SetActive(true); 
+        public List<string> lines;
+        public Vector2 coords; // where the panel moves to
+        // public GameObject highlight;
+        public RectTransform highlight;
+
+        // public Vector2 arrowcoords; //where arrow moves
+
+        // public float arrowrotation; //where arrow points
+
     }
 
-}
+    [Serializable]
+    public class TutorialSet
+    {
+        public List<TutorialSegment> segments;
+    }
 
-[Serializable]
-
-public class TutorialSegment
-{
-    public List<string> lines;
-    public Vector2 coords; // where the panel moves to
-    // public GameObject highlight;
-    public RectTransform highlight;
-
-    // public Vector2 arrowcoords; //where arrow moves
-
-    // public float arrowrotation; //where arrow points
-
-}
-
-[Serializable]
-public class TutorialSet
-{
-    public List<TutorialSegment> segments;
-}
-
- 
+    
