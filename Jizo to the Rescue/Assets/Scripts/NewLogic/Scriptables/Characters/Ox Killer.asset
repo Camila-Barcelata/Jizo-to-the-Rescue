@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 68
   isTengu: 0
-  Destination: 1
+  Destination: 3
   introLines:
   - character_text: Oh, Boddhisattva Jizo, please spare me!
     baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}
@@ -96,7 +96,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: hearmeout2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}
@@ -108,7 +108,7 @@ MonoBehaviour:
       answers:
       - answer_text: (It seems I won't get any more information here.)
         nextID: violationofprecepts
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}
@@ -243,7 +243,7 @@ MonoBehaviour:
       nodeID: secondchanceending3
       answers:
       - answer_text: (It seems I won't get any more information here.)
-        nextID: respectanddignity4
+        nextID: IntroductionText
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
@@ -256,7 +256,7 @@ MonoBehaviour:
       answers:
       - answer_text: (It seems I won't get any more information here.)
         nextID: IntroductionText
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: -7342698170883598648, guid: 906a97c89dfff4346a81314fd1044d1b, type: 3}

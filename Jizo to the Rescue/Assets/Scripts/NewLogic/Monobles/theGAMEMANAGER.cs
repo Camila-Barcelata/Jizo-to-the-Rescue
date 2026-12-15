@@ -103,6 +103,7 @@ public class theGAMEMANAGER : MonoBehaviour
         }
     }
 
+
     public void TriggerGameOver()
         {
             //loads gameover
@@ -120,17 +121,20 @@ public class theGAMEMANAGER : MonoBehaviour
         { start = 0; end = 3; }
         else if (day == 2)
         { 
-            start = 3; 
-            end = 6; 
-            if(!sinnerSentToHell)
-            {
-                for(int i = 3; i<5 && i < characters.Count; i++)
+            for(int i = 3; i<5 && i < characters.Count; i++)
                 {
                     picks.Add(characters[i]);
+                    Debug.Log("adding character element:" +i);
                 }
-                picks.Add(characters[6]); //supposed to be the sinner2human character
+            if(sinnerSentToHell)
+            {
+                picks.Add(characters[5]); //supposed to be the sinner2human character
+                Debug.Log("adding character element:" +5);
                 return picks;
-            }
+            } 
+            picks.Add(characters[6]);
+            Debug.Log("adding character element:" +6);
+            return picks;
 
         }
         else if (day == 3) 
@@ -181,6 +185,31 @@ public class theGAMEMANAGER : MonoBehaviour
         if (choice == Realm.Heaven) 
             soulsSentToHeaven++;
             //tell tara that we should make characters a queue. or that day cycle shouldn't be handling the current person
+
+        HandleReoccurringCharacters(person, choice);
+    }
+
+    void HandleReoccurringCharacters(CharacterDetailsInspector person, Realm choice)
+    {
+        if(person.caseFile.characterName== "Ado Matagoro")
+        {
+            if(choice == Realm.Hell)
+            {
+                sinnerSentToHell = true;
+            } else
+            {
+                sinnerSentToHell = false;
+            }
+        } else if (person.caseFile.characterName == "Lady Yanagiya")
+        {
+            if(choice == Realm.Hell)
+            {
+                yanagiyaSentToHell = true;
+            } else
+            {
+                yanagiyaSentToHell = false;
+            }
+        }
     }
 
 

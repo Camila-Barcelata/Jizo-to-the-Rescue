@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 66
   isTengu: 1
-  Destination: 0
+  Destination: 3
   introLines:
   - character_text: "Yoo-hoo Jizo! It\u2019s nice so to see you. "
     baseSprite: {fileID: 6972631955050982647, guid: 9399106c3108f49bdb7562966b15561e, type: 3}

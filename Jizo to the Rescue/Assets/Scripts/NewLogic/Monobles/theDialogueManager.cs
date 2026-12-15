@@ -53,6 +53,7 @@ public class DialogueManager : MonoBehaviour
             if (n.CountsTowardsEnding)
             {
                 countEnd.Add(n);
+                Debug.Log("adding node " + n.nodeID + "to countEnd");
             }
         }
         TraverseToNode("IntroductionText");
@@ -152,19 +153,20 @@ public class DialogueManager : MonoBehaviour
     void CheckForEndingDialogue(Node node)
     {
 
-        Debug.Log("SINNNENRNRNENRNERNENR is checking for ending dialogue");
+        Debug.Log("checking for ending dialogue");
         if (node.CountsTowardsEnding && !visited.Contains(node))
         {
-            Debug.Log("adding node SINNER");
+            Debug.Log("adding node: " + node.nodeID);
             visited.Add(node);
         }
  
         // on the ending node, and been through every marked node -> the controller plays the final remarks
         //if (node.nodeID == "ending" && visited.Count == countEnd.Count)
+        Debug.Log("visited and count end comparison: " + visited.Count + " " + countEnd.Count);
         if (visited.Count == countEnd.Count)
         {
             
-            Debug.Log("visited and count end comparison: " + visited.Count + " " + countEnd.Count);
+            Debug.Log("visited and count end comparison, reached ending: " + visited.Count + " " + countEnd.Count);
             answerButton1.onClick.AddListener(interviewController.ReachedEnding);
             answerButton2.onClick.AddListener(interviewController.ReachedEnding);
             return;

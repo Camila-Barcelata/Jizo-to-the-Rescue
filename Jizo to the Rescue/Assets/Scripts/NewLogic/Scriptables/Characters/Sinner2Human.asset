@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 20
   isTengu: 0
-  Destination: 0
+  Destination: 3
   introLines:
   - character_text: Well, well, well...
     baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -75,7 +75,7 @@ MonoBehaviour:
         nextID: humanmistookforlord
       - answer_text: "I\u2019m pretty sure we\u2019ve met. "
         nextID: humanmaybeinapastlife
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -86,20 +86,8 @@ MonoBehaviour:
       nodeID: humanmistookforlord
       answers:
       - answer_text: "I\u2019m pretty sure we\u2019ve met. "
-        nextID: humanmaybeinapastlife
-      markedGrey: 1
-      isALastNode: 0
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
-      mouthSprite: {fileID: 0}
-  - key: humanmaybeinapastlife
-    value:
-      character_text: "Well, I don\u2019t remember you. Maybe in a past life? But I can\u2019t remember my past lives, so how could I tell you?"
-      nodeID: humanmaybeinapastlife
-      answers:
-      - answer_text: '... '
-        nextID: "humanwouldn\u2019tyouliketoknow"
-      markedGrey: 1
+        nextID: (humanallknowing)
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -116,6 +104,18 @@ MonoBehaviour:
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
       mouthSprite: {fileID: 0}
+  - key: humanmaybeinapastlife
+    value:
+      character_text: "Well, I don\u2019t remember you. Maybe in a past life? But I can\u2019t remember my past lives, so how could I tell you?"
+      nodeID: humanmaybeinapastlife
+      answers:
+      - answer_text: '... '
+        nextID: "humanwouldn\u2019tyouliketoknow"
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
+      mouthSprite: {fileID: 0}
   - key: "humanwouldn\u2019tyouliketoknow"
     value:
       character_text: "Whatever. I mean, I guess that\u2019s rude of me to say. Would you like to here how I got here?  "
@@ -123,7 +123,7 @@ MonoBehaviour:
       answers:
       - answer_text: Of course.
         nextID: stealingfromrich
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -135,7 +135,7 @@ MonoBehaviour:
       answers:
       - answer_text: Stealing?
         nextID: sitby
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -147,7 +147,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: sitby2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -161,7 +161,7 @@ MonoBehaviour:
         nextID: forgoodcause
       - answer_text: How noble of you.
         nextID: hownoble
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -185,7 +185,7 @@ MonoBehaviour:
       answers:
       - answer_text: '[Keep listening]'
         nextID: hownoble2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -197,7 +197,7 @@ MonoBehaviour:
       answers:
       - answer_text: ...
         nextID: itsanhonor
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -281,7 +281,7 @@ MonoBehaviour:
       answers:
       - answer_text: ...
         nextID: itsanhonor2
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}
@@ -293,7 +293,7 @@ MonoBehaviour:
       answers:
       - answer_text: Hmmm, I think I understand your story. Is there anything else you want to tell me?
         nextID: pleasehavemercy
-      markedGrey: 1
+      markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 21300000, guid: 4482c82ec652c46e1a3a9911f78ec725, type: 3}

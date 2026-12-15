@@ -12,7 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f395e524722d44617a6d4bfd8d66ee5c, type: 3}
   m_Name: InspectorDictionary
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
-  baseSprites: []
-  mouthSprites: []
-  topOptionDialogue: []
   karmicMerit: 0
+  isTengu: 0
+  Destination: 3
+  introLines: []
+  finalLines: []
+  hellLines: []
+  humanLines: []
+  heavenLines: []
+  CharacterNodes: []
+  caseFile:
+    characterName: 
+    characterAge: 
+    karmicMerit: 0
+    reasons: 

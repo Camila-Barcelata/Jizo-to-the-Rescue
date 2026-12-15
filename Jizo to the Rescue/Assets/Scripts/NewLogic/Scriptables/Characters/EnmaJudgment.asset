@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 0
   isTengu: 0
-  Destination: 0
+  Destination: 3
   introLines:
   - character_text: ...
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
@@ -22,7 +22,10 @@ MonoBehaviour:
   - character_text: I guess this is it.
     baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
     mouthSprite: {fileID: 0}
-  finalLines: []
+  finalLines:
+  - character_text: ...
+    baseSprite: {fileID: -8777887003794476752, guid: 5201070ff4c0b4004ad3a7f90069d39e, type: 3}
+    mouthSprite: {fileID: 0}
   hellLines: []
   humanLines: []
   heavenLines: []
@@ -868,7 +871,7 @@ MonoBehaviour:
       baseSprite: {fileID: 3947506288279856913, guid: a82071476aa7cbd4ca767ed5a02ae336, type: 3}
       mouthSprite: {fileID: 0}
   caseFile:
-    characterName: 
-    characterAge: 
-    karmicMerit: 0
-    reasons: 
+    characterName: Enma
+    characterAge: Immortal
+    karmicMerit: 100
+    reasons: Your best friend.

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 60
   isTengu: 1
-  Destination: 0
+  Destination: 3
   introLines:
   - character_text: "Jizo Bosastsu, I suspect you\u2019ve heard of me before..."
     baseSprite: {fileID: -8460954211515804932, guid: d591d2fe2300f8146ba7784b900837bf, type: 3}

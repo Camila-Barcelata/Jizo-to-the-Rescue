@@ -109,7 +109,6 @@ public class theInterviewScontroller : MonoBehaviour
         person = currentPerson;
         //Realmimage.gameObject.SetActive(false);
         nextButton.SetActive(false);
-        Debug.Log("next button active? begin interview" + nextButton.activeSelf);
         resetButton.gameObject.SetActive(false);
  
         stage = Stage.Intro;

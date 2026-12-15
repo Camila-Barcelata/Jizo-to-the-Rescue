@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 75
   isTengu: 0
-  Destination: 0
+  Destination: 3
   introLines:
   - character_text: This is your first fallen soul to judge, Bodhisattva Jizo.
     baseSprite: {fileID: 7801337745663337555, guid: 4067fb8f837004cf59a3356934de4775, type: 3}

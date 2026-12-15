@@ -14,214 +14,164 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDetailsInspector
   karmicMerit: 45
   isTengu: 0
-  Destination: 1
+  Destination: 3
   introLines:
   - character_text: "Hello. My name is Lady Yanagiya. Please treat me kindly... I\u2019ve gone through so much. "
     baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
     mouthSprite: {fileID: 0}
   finalLines:
-  - character_text: "Well, my lord, you\u2019ve heard my story. I hope you sympathize with me. "
-    baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-    mouthSprite: {fileID: 0}
-  - character_text: "I truly believe I am deserving of the pure land\u2014I followed the scripture as well as I could! I just can\u2019t believe I fell for that hideous mouse\u2019s trap\u2026"
-    baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-    mouthSprite: {fileID: 0}
-  - character_text: Please be merciful, Jizo Bodhisattva!
+  - character_text: I have told you everything there is to know about my life. It was a short and tragic one.
     baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
     mouthSprite: {fileID: 0}
   hellLines:
-  - character_text: "Wh... why, my lord? I don\u2019t understand. I admit I\u2019ve been a bit superficial throughout my life, but..."
+  - character_text: I wish I could say this saddens me, but it does not. A life in Hell is nothing new to me.
     baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
     mouthSprite: {fileID: 0}
-  - character_text: "No, no, that\u2019s it. I... apologize for the way I\u2019ve acted. I know you don\u2019t want to do this."
-    baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-    mouthSprite: {fileID: 0}
-  - character_text: Very well. I will learn, my lord. Perhaps I will see you in another life.
+  - character_text: But I at least thought you were kinder than THIS Jizo Bosatsu.
     baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
     mouthSprite: {fileID: 0}
   humanLines:
-  - character_text: Ah... I understand. I could have lived my life with the Buddhist values more in mind.
-    baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-    mouthSprite: {fileID: 0}
-  - character_text: I appreciate your sympathy and for lending me an ear, Bodhisattva Jizo.
-    baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-    mouthSprite: {fileID: 0}
-  - character_text: I promise to you... I will do better in my next life.
+  - character_text: Thank you, Jizo. I only hope that my next life will treat me kinder than the previous one.
     baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
     mouthSprite: {fileID: 0}
   heavenLines:
-  - character_text: this is technically not supposed to be here...
+  - character_text: 'The Pure Land? You mean I will finally be freed from this endless cycle of death and rebirth?  '
+    baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
+    mouthSprite: {fileID: 0}
+  - character_text: 'What they say about you must be true: the kindest, most compassionate Boddhisattva. Thank you!'
     baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
     mouthSprite: {fileID: 0}
   CharacterNodes:
   - key: IntroductionText
     value:
-      character_text: "Hello. My name is Lady Yanagiya. Please treat me kindly... I\u2019ve gone through so much. "
+      character_text: "Hello. My name is Lady Yanagiya. Please treat me kindly... I\u2019ve gone through so much."
       nodeID: IntroductionText
       answers:
-      - answer_text: "\u201CLady\u201D? Are you of noble blood?"
-        nextID: NobleBlood
+      - answer_text: Are you of noble blood?
+        nextID: hellescapedmylife
       - answer_text: What has transpired that you believe warrants my compassion?
-        nextID: TaleLord
+        nextID: hellnothingbutsadness
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
       mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: NobleBlood
+  - key: hellescapedmylife
     value:
-      character_text: "Yes, my lord. My father is a wealthy aristocrat. Though that is not important here\u2026"
-      nodeID: NobleBlood
+      character_text: No, my lord. If only I were. Then I might have escaped my life, full of nothing but pain and despair.
+      nodeID: hellescapedmylife
       answers:
-      - answer_text: (Seems like I won't get anymore answers here)
+      - answer_text: "I could have sworn I\u2019ve seen your face before..."
+        nextID: nomemoryofit
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
+      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
+  - key: nomemoryofit
+    value:
+      character_text: ' No, my lord, unless we have met many lives ago. In which case, I would have no memory of it.'
+      nodeID: nomemoryofit
+      answers:
+      - answer_text: (It seems I won't get any more information here.)
         nextID: IntroductionText
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
       mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: TaleLord
+  - key: hellnothingbutsadness
     value:
-      character_text: "It\u2019s quite the tale, my lord... I was at Kiyomizu. I had gone to pray to Kannon. When a handsome man approached me."
-      nodeID: TaleLord
+      character_text: O, most merciful Boddhisattva, my life has been nothing but sadness.
+      nodeID: hellnothingbutsadness
       answers:
-      - answer_text: Why had you gone to pray?
-        nextID: BeautifulYanagiya
-      - answer_text: Who was the man?
-        nextID: HandsomeGuy
+      - answer_text: '[Keep listening]'
+        nextID: hellnothingbutsadness2
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
       mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: BeautifulYanagiya
+  - key: hellnothingbutsadness2
     value:
-      character_text: "Well\u2026 While I am of beautiful visage, my luck romantically had been stale. I went to pray for love."
-      nodeID: BeautifulYanagiya
+      character_text: I have spent it suffering at the hands of oni in the bowels of Hell.
+      nodeID: hellnothingbutsadness2
       answers:
-      - answer_text: "If you\u2019re so beautiful, why the lack of suitors?"
-        nextID: YanagiyaFrus
+      - answer_text: What have you done to deserve such a fate?
+        nextID: burnedalive
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
       mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: HandsomeGuy
+  - key: burnedalive
     value:
-      character_text: "At first glance, he simply looked like\u2026 A handsome aristocrat. He said\u2026 Oh, I was a fool\u2026"
-      nodeID: HandsomeGuy
+      character_text: I do not know. My punishment---burned alive at the hands of oni until my skin has been charred blackfor thousands of kalpas---THAT is all I have ever known.
+      nodeID: burnedalive
       answers:
-      - answer_text: What did he say?
-        nextID: BoldMan
+      - answer_text: That sounds horrible.
+        nextID: trulyterrible
       markedGrey: 0
       isALastNode: 0
       CountsTowardsEnding: 1
       baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
       mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: YanagiyaFrus
+  - key: trulyterrible
     value:
-      character_text: "Are you trying to say I\u2019m ugly? My advisor tells me I\u2019m beautiful all the time. That\u2019s all that matters, anyway. As I was saying\u2026"
-      nodeID: YanagiyaFrus
+      character_text: It was. I must have done something truly terrible in my first life to have suffered so.
+      nodeID: trulyterrible
       answers:
-      - answer_text: (Seems like I won't get anymore answers here)
+      - answer_text: ...
+        nextID: anendlesscycle
+      markedGrey: 0
+      isALastNode: 1
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
+      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
+  - key: anendlesscycle
+    value:
+      character_text: But what does it matter? Life, death, rebirth---an endless cycle that leads to nothing but pain.
+      nodeID: anendlesscycle
+      answers:
+      - answer_text: "Surely you don\u2019t truly believe something so depressing."
+        nextID: somethingsodepressing
+      - answer_text: I am sorry you think that.
+        nextID: resignedtomyfate
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
+      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
+  - key: somethingsodepressing
+    value:
+      character_text: "Wouldn\u2019t you, most compassionate Jizo, if YOU had been burned at the stake over and over again, until you could remember nothing else?"
+      nodeID: somethingsodepressing
+      answers:
+      - answer_text: ...I suppose I would.
+        nextID: hellterribleplace
+      markedGrey: 0
+      isALastNode: 0
+      CountsTowardsEnding: 1
+      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
+      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
+  - key: resignedtomyfate
+    value:
+      character_text: 'It is no matter. I am resigned to my fate. Whatever you have in store for me, it does not matter. I will eventually end up back in Hell anyway. '
+      nodeID: resignedtomyfate
+      answers:
+      - answer_text: (It seems I won't get any more information here.)
         nextID: IntroductionText
       markedGrey: 0
       isALastNode: 1
       CountsTowardsEnding: 1
       baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
       mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: BoldMan
+  - key: hellterribleplace
     value:
-      character_text: "He was a bold man. He said he was unmarried... Complimented me\u2026 And asked for my hand in marriage. Of course, I obliged. I had gone to pray for someone like him, after all!"
-      nodeID: BoldMan
+      character_text: ....I apologize if what I have said has been harsh, O Jizo Bosatsu. But you must understand, Hell is a terrible place.
+      nodeID: hellterribleplace
       answers:
-      - answer_text: Why did you say you were a fool?
-        nextID: StrangeOccur
-      - answer_text: Did you know him?
-        nextID: RatTale
-      markedGrey: 0
-      isALastNode: 0
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: StrangeOccur
-    value:
-      character_text: "Well, during the wedding ceremony\u2026 I kept noticing strange occurrences... "
-      nodeID: StangeOccur
-      answers:
-      - answer_text: '[Keep listening]'
-        nextID: StangeOccur2
-      markedGrey: 0
-      isALastNode: 0
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: StangeOccur2
-    value:
-      character_text: "Tiger-like dogs lurching from corners, rats cooking the very food we were eating\u2026 It was all very impure! "
-      nodeID: StrangeOccur2
-      answers:
-      - answer_text: '[Keep listening]'
-        nextID: StrangeOccur3
-      markedGrey: 0
-      isALastNode: 0
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: StrangeOccur3
-    value:
-      character_text: "That\u2019s when I knew all wasn\u2019t as it seemed. "
-      nodeID: StrangeOccur3
-      answers:
-      - answer_text: (Let me ask her some more questions.)
-        nextID: IntroductionText
-      markedGrey: 0
-      isALastNode: 1
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: RatTale
-    value:
-      character_text: "Not at first. But when I realized the truth of his home, it was like I could see with a fresh pair of eyes. He was no man\u2026 "
-      nodeID: RatTale
-      answers:
-      - answer_text: '[Keep listening]'
-        nextID: RatTale2
-      markedGrey: 0
-      isALastNode: 0
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: RatTale2
-    value:
-      character_text: He was a rat! Without sparing a second, I used one of the strings from my koto to spring a trap on him.
-      nodeID: RatTale2
-      answers:
-      - answer_text: '[Keep listening]'
-        nextID: RatTale3
-      markedGrey: 0
-      isALastNode: 0
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: RatTale3
-    value:
-      character_text: 'I saw him start to gnaw through it, but I had turned my back and started to run before I saw much more. '
-      nodeID: RatTale3
-      answers:
-      - answer_text: '[Keep listening]'
-        nextID: ending
-      markedGrey: 0
-      isALastNode: 0
-      CountsTowardsEnding: 1
-      baseSprite: {fileID: 2993617451595162224, guid: 811475fc1c6d847f4874ce00635fdb7d, type: 3}
-      mouthSprite: {fileID: 7482667652216324306, guid: a21a1bfaf0db54809a4ba1376d3ded8f, type: 3}
-  - key: ending
-    value:
-      character_text: "There\u2019s no way a beautiful lady like me could me married to vermin like him!"
-      nodeID: RatTale4
-      answers:
-      - answer_text: (It seems like her story's over.)
+      - answer_text: (I don't think I'll get any more information here.)
         nextID: IntroductionText
       markedGrey: 0
       isALastNode: 1
@@ -232,4 +182,4 @@ MonoBehaviour:
     characterName: Lady Yanagiya
     characterAge: 22
     karmicMerit: 45
-    reasons: A noble lady from Kyoto desperate for a husband, she married the powerful and mysterious Lord Gonnokami, only to discover after their marriage that he was actually a rat disguised as a human!
+    reasons: A young woman who has spent thousands of kalpas being burned alive in Hell at the hands of malevolent oni. What could she have done to deserve such a fate?
