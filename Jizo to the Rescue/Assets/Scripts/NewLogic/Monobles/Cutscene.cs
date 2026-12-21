@@ -19,6 +19,7 @@ public class Cutscene : MonoBehaviour
     [SerializeField] Image mouthImage;
     [SerializeField] Button continueButton; // click to go to the next line
     [SerializeField] theInterviewScontroller interviewController;
+    [SerializeField] HandwritingText handwritingText;
  
     List<CutsceneLine> lines;
     int index;
@@ -51,7 +52,8 @@ public class Cutscene : MonoBehaviour
     void ShowLine()
     {
         CutsceneLine line = lines[index];
-        textBox.text = line.character_text;
+        // textBox.text = line.character_text;
+        handwritingText.StartHandwritingText(line.character_text, textBox);
         baseImage.sprite = line.baseSprite;
         baseImage.preserveAspect = true;
         mouthImage.sprite = line.mouthSprite;

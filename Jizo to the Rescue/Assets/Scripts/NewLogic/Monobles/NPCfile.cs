@@ -22,15 +22,12 @@ public class NPCfile : MonoBehaviour
             scrollDisplay.gameObject.SetActive(false);
         else
             scrollDisplay.gameObject.SetActive(true);
-            NPCtextdisplay();
-        
-
-        
+            //NPCtextdisplay();
     }
-    public void NPCtextdisplay()
-    {
-        textbox.text = "Lady Yanagiya";
-    }
+    // public void NPCtextdisplay()
+    // {
+    //     textbox.text = "Lady Yanagiya";
+    // }
 
 
 

@@ -24,6 +24,7 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] TMP_Text answerText2;
  
     [SerializeField] theInterviewScontroller interviewController;
+    [SerializeField] HandwritingText handwritingText;
  
     [SerializeField] CharacterDetailsInspector person;
  
@@ -73,7 +74,8 @@ public class DialogueManager : MonoBehaviour
     void DisplayNode(Node node)
     {
         // displaying stuff
-        textBox.text = node.character_text;
+        //textBox.text = node.character_text;
+        handwritingText.StartHandwritingText(node.character_text, textBox);
         //the character sprites as list implementation
         baseImage.sprite = node.baseSprite;
         baseImage.preserveAspect = true;

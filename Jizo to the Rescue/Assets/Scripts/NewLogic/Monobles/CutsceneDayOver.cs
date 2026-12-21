@@ -20,6 +20,8 @@ public class CutsceneDayOver : MonoBehaviour
     [SerializeField] SpriteRenderer baseSpriteRenderer;
     [SerializeField] SpriteRenderer mouthSpriteRenderer;
     [SerializeField] Button continueButton; // click to go to the next line
+    [SerializeField] HandwritingText handwritingText;
+
     
     //this is only serialized so you can view it in the inspector for debugging:
     [SerializeField] EnmaDialogueObject currEnmaDialogueObject; //scriptable objs that represent enma's
@@ -67,7 +69,7 @@ public class CutsceneDayOver : MonoBehaviour
     void ShowLine()
     {
         CutsceneLineDayOver line = lines[index];
-        textBox.text = line.character_text;
+        handwritingText.StartHandwritingText(line.character_text, textBox);
         nameTag.text = line.personTalking;
         baseSpriteRenderer.sprite = line.baseSprite;
         mouthSpriteRenderer.sprite = line.mouthSprite;
