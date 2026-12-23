@@ -227,24 +227,24 @@ public class theGAMEMANAGER : MonoBehaviour
         ContinueAfterJudgment();
     }
 
-    public void ContinueAfterJudgment()
+   public void ContinueAfterJudgment()
+{
+    if (theDayCYCLE.dayCycleInstance.NextPerson())
     {
-        if (theDayCYCLE.dayCycleInstance.NextPerson())
-        {
-            SetGameState(GameState.Interview);
-        }
-        else if (day == 4)
-        {
-            if (lives <= 0 || reputationValue <= 0)
-                SetGameState(GameState.Gameover);
-            else
-                SetGameState(GameState.GameEnding);
-        }
-        else
-        {
-            SetGameState(GameState.StatReview);
-        }
+        SetGameState(GameState.Interview);
     }
+    else if (day == 4)
+    {
+        if (lives <= 0 || reputationValue <= 0)
+            SetGameState(GameState.Gameover);
+        else
+            SetGameState(GameState.GameEnding);
+    }
+    else
+    {
+        SetGameState(GameState.StatReview);
+    }
+}
  
     //
     public void AfterStatReview()

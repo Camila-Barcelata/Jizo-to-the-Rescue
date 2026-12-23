@@ -8461,9 +8461,9 @@ MonoBehaviour:
   continueButton: {fileID: 1487165093}
   handwritingText: {fileID: 890697772}
   lines:
-  - personTalking: 
-    character_text: 
-    baseSprite: {fileID: 0}
+  - personTalking: Enma
+    character_text: Hey Buddha wassup
+    baseSprite: {fileID: 920920076647761709, guid: f6e8efc017aad429c82b618004d98a64, type: 3}
 --- !u!1 &1715699861
 GameObject:
   m_ObjectHideFlags: 0
