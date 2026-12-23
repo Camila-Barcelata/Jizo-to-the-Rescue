@@ -96,6 +96,7 @@ public class theGAMEMANAGER : MonoBehaviour
                 theDayCYCLE.dayCycleInstance.FinishedResults();
                 break;
             case GameState.GameEnding:
+                SceneManager.LoadScene("Ending"); // for the ending
                 break;
             case GameState.Gameover:
                 TriggerGameOver();
@@ -216,14 +217,33 @@ public class theGAMEMANAGER : MonoBehaviour
  
     //THIS STUFF IS AFTER THINGS ARE OVER <3
     public void AfterJudgment()
-    {   if (CurrentState != GameState.Judgment) //yeets it out
+    {
+        if (CurrentState != GameState.Judgment)
             return;
-        if (theDayCYCLE.dayCycleInstance.NextPerson())
-            SetGameState(GameState.Interview);  //deicdes if its supposed to be another person
-            
-        else
-            SetGameState(GameState.StatReview); // day over
 
+        if (theDayCYCLE.dayCycleInstance.TryPlayFlashback())
+            return;
+
+        ContinueAfterJudgment();
+    }
+
+    public void ContinueAfterJudgment()
+    {
+        if (theDayCYCLE.dayCycleInstance.NextPerson())
+        {
+            SetGameState(GameState.Interview);
+        }
+        else if (day == 4)
+        {
+            if (lives <= 0 || reputationValue <= 0)
+                SetGameState(GameState.Gameover);
+            else
+                SetGameState(GameState.GameEnding);
+        }
+        else
+        {
+            SetGameState(GameState.StatReview);
+        }
     }
  
     //

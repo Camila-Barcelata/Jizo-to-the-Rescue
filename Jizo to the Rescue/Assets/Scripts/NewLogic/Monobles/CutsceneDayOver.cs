@@ -34,6 +34,7 @@ public class CutsceneDayOver : MonoBehaviour
     void Awake()
     {
         Debug.Log("awoke cutscene day over script");
+      
         currEnmaDialogueObject = theGAMEMANAGER.Instance.enmaDialogueObjects[(theGAMEMANAGER.Instance.day)-1];
         lines = currEnmaDialogueObject.introLines;
         continueButton.onClick.AddListener(NextLine);

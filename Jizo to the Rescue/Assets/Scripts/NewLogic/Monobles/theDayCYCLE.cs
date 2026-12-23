@@ -70,5 +70,21 @@ public class theDayCYCLE : MonoBehaviour
         currentPerson = dayPeople[currentPersonIndex];
         return true;
     }
+
+//new stuff------
+
+
+    [SerializeField] FlashbackPlayer flashbackPlayer;
+    bool flashbackShown;
+
+    public bool TryPlayFlashback()
+{
+    if (theGAMEMANAGER.Instance.day != 4|| flashbackShown || currentPersonIndex != 0)
+        return false;
+
+    flashbackShown = true;
+    flashbackPlayer.StartFlashback();
+    return true;
 }
+ }
 

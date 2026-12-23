@@ -19,5 +19,7 @@ public class EnmaDialogueObject : ScriptableObject
 
     public TutorialSet dayTutorialSet = new();
 
+    
+
 
 }
